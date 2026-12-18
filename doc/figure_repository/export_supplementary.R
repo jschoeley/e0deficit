@@ -1,7 +1,7 @@
-# Prepare supplementary figure repository for Zenodo
+# Prepare supplementary figure and table repository
 #
 # Each figure should be either svg or png and associated with a csv file
-# holding the figures data.
+# holding the figures data. Table data is given in csv.
 
 # Init --------------------------------------------------------------------
 
@@ -118,3 +118,25 @@ elbow <- read.csv(input('out/51-cluster_elbow.csv'))
 silhouette <- read.csv(input('out/51-cluster_silhouette.csv'))
 cluster <- merge(elbow, silhouette, by = 'k', all = TRUE, sort = TRUE)
 write_data(cluster, 13)
+
+# TableS1: convert from tex to csv
+data_sources_tex <- readLines(input('out/72-datasources.tex'))
+data_sources_rows <- grep('&', data_sources_tex, value = TRUE, fixed = TRUE)
+data_sources_rows <- sub('\\\\\\\\[[:space:]]*$', '', data_sources_rows)
+data_sources <- read.table(text = paste(data_sources_rows, collapse = '\n'),
+                           header = TRUE, sep = '&', strip.white = TRUE,
+                           quote = '', comment.char = '', colClasses = 'character',
+                           check.names = FALSE)
+stopifnot(nrow(data_sources) > 0L, ncol(data_sources) == 4L)
+write.csv(data_sources, output('tableS1.csv'), row.names = FALSE,
+          na = 'NA', fileEncoding = 'UTF-8')
+
+# TableS2: select columns and adapt labels
+cluster_assignments <- read.csv(input('out/51-deficit_clusters.csv'),
+                                colClasses = 'character')
+table_s2 <- cluster_assignments[, c('region_iso', 'cluster_dtw',
+                                    'cluster_alpha', 'cluster_fixed')]
+names(table_s2) <- c('Region', 'Hierarchical', 'Probabilistic', 'Non-probabilistic')
+stopifnot(nrow(table_s2) > 0L)
+write.csv(table_s2, output('tableS2.csv'), row.names = FALSE,
+          na = 'NA', fileEncoding = 'UTF-8')

@@ -1,10 +1,5 @@
 # Figure repository
 
-Figures and associated CSV source data use the numbering in the manuscript.
-`figure1`–`figure4` contain the main-manuscript figures and are unchanged.
-Supplementary numbering follows the order of figure environments in
-[`e0deficit_methods_protocol.tex`](../methods_protocol/e0deficit_methods_protocol.tex).
-
 ## Figure list
 
 | Figure | Image | Source data | Description |
@@ -13,7 +8,7 @@ Supplementary numbering follows the order of figure environments in
 | 2 | [SVG](figure2.svg) | [CSV](figure2.csv) | Typology of life expectancy deficit trajectories |
 | 3 | [SVG](figure3.svg) | [CSV](figure3.csv) | Annual and combined-period life expectancy deficits by country |
 | 4 | [SVG](figure4.svg) | [CSV](figure4.csv) | Age decomposition of life expectancy deficits |
-| S1 | [PNG](figureS1.png) | [CSV](figureS1.csv) | Estimated and empirical bias correction factors, Austrian females |
+| S1 | [PNG](figureS1.png) | [CSV](figureS1.csv) | Estimated and raw bias correction factors, Austrian females |
 | S2 | [PNG](figureS2.png) | [CSV](figureS2.csv) | Corrected, unadjusted, and HMD benchmark death rates, Austrian females |
 | S3 | [SVG](figureS3.svg) | Not applicable (illustration) | Illustration of p-value calculation |
 | S4 | [SVG](figureS4.svg) | [CSV](figureS4.csv) | Life expectancy estimates compared with HMD and Eurostat |
@@ -26,6 +21,13 @@ Supplementary numbering follows the order of figure environments in
 | S11 | [SVG](figureS11.svg) | [CSV](figureS11.csv) | Country rankings under alternative counterfactual models |
 | S12 | [SVG](figureS12.svg) | [CSV](figureS12.csv) | Deficit trajectories and clusters under alternative counterfactual models |
 | S13 | [SVG](figureS13.svg) | [CSV](figureS13.csv) | Within-cluster sum of squares and average silhouette width |
+
+## Table list
+
+| Table | Data | Description |
+| --- | --- | --- |
+| S1 | [CSV](tableS1.csv) | Data sources by country and year |
+| S2 | [CSV](tableS2.csv) | Regional cluster assignments under different clustering procedures |
 
 ## Data provenance
 
@@ -48,4 +50,9 @@ Supplementary numbering follows the order of figure environments in
 | S11 | `out/95-deficit_rank_by_model.csv` |
 | S12 | `out/95-deficit_cluster_by_model.csv` |
 | S13 | Full join of `out/51-cluster_elbow.csv` and `out/51-cluster_silhouette.csv` by `k`, sorted by `k` |
+
+| Table | Source |
+| --- | --- |
+| S1 | `out/72-datasources.tex`, converted to CSV |
+| S2 | `out/51-deficit_clusters.csv`, with labels adapted for readability |
 
