@@ -63,7 +63,7 @@ Throughout the analysis population exposures and annual death counts by sex are 
 
 We perform simulation-based uncertainty propagation throughout our analysis via a Poisson parametric bootstrap of the life table estimates and a random walk simulation of the Lee-Carter forecast. Based on this we derive a p-value for the estimated life expectancy deficit, i.e. the probability of observing or exceeding an estimated life expectancy deficit given the continuation of pre-pandemic trends (see methods appendix ``Life table inference'' for details).
 
-We ensured that our findings are robust against changes in counterfactual, changes in fitting period, and changes in clustering procedure (see methods appendix ``Robustness and sensitivity''). The complete analysis workflow is explained in detail in the methods appendix. The analysis script is available from \href{https://github.com/jschoeley/e0deficit}{\texttt{https://github.com/jschoeley/e0deficit}}.
+We ensured that our findings are robust against changes in counterfactual, changes in fitting period, and changes in clustering procedure (see methods appendix ``Robustness and sensitivity''). The complete analysis workflow is explained in detail in the methods appendix. The analysis script is available from \href{https://doi.org/10.5281/zenodo.21808782}{Zenodo via 10.5281/zenodo.21808782}.
 
 \clearpage
 
@@ -72,8 +72,8 @@ We ensured that our findings are robust against changes in counterfactual, chang
 \subsection{Data sources}
 
 The inputs for our analysis are death and population counts by age, year, sex, and country. We source\footnote{
-\href{https://github.com/jschoeley/e0deficit/blob/main/src/12-download_death.R}{\texttt{github.com/jschoeley/e0deficit/blob/main/src/12-download\_death.R}}\\
-\href{https://github.com/jschoeley/e0deficit/blob/main/src/11-download_population_and_rates.R}{\texttt{github.com/jschoeley/e0deficit/blob/main/src/11-download\_population\_and\_rates.R}}
+\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/12-download\_death.R} (10.5281/zenodo.21808782)}\\
+\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/11-download\_population\_and\_rates.R} (10.5281/zenodo.21808782)}
 } the death counts from:
 
 \begin{itemize}
@@ -172,7 +172,7 @@ We excluded Scotland and Chile from the age decomposition as we found artifacts 
 
 \subsubsection{Death count age harmonization}
 
-As the HMD-STMF input data are not harmonized in terms of age grouping we perform\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/21-harmonize_death_with_exposures.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/21-harmonize\_death\_with\_exposures.R}}} a model-based ungrouping of deaths into single ages for each region-year-sex stratum using the Penalized Composite Link Method (PCLM) \citep{Rizzi2015} implemented in the R package \texttt{ungroup} \citep{Pascariu2018}.
+As the HMD-STMF input data are not harmonized in terms of age grouping we perform\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/21-harmonize\_death\_with\_exposures.R} (10.5281/zenodo.21808782)}} a model-based ungrouping of deaths into single ages for each region-year-sex stratum using the Penalized Composite Link Method (PCLM) \citep{Rizzi2015} implemented in the R package \texttt{ungroup} \citep{Pascariu2018}.
 
 The original death counts over single-year age groups $\mathbf{d}^\mathrm{single}=\left(d_{j=1}, \ldots, d_J\right)^\intercal$ have been grouped (summed) into discrete age bins $\mathbf{d}^\mathrm{grouped}=\left(d_{i=1}, \ldots, d_I\right)^\intercal$ of varying width. We assume the grouped death counts to arise from a Poisson distribution with mean $\mu_i$:
 
@@ -212,7 +212,7 @@ $$
 
 \subsubsection{Bias correction of age-specific annual death counts}
 
-The purpose of our bias correction model is to correct any systematic deviations between our age-specific mortality rate estimates and the official annual estimates. While the HMD-STMF death counts allow for timely estimates of current mortality they sometimes deviate substantially from official annual estimates due to different population definitions and reporting guidelines in the weekly death reporting compared to the annual reporting. Because these systematic biases are stable in time, they can be estimated and corrected. To that end we estimate\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/31-rate_bias_correction.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/31-rate\_bias\_correction.R}}} a correction factor $\widehat{c}_{xy}$ which, if multiplied with the single-age annual death counts, $\widehat{d}_{xy}$, yields the corrected counts:
+The purpose of our bias correction model is to correct any systematic deviations between our age-specific mortality rate estimates and the official annual estimates. While the HMD-STMF death counts allow for timely estimates of current mortality they sometimes deviate substantially from official annual estimates due to different population definitions and reporting guidelines in the weekly death reporting compared to the annual reporting. Because these systematic biases are stable in time, they can be estimated and corrected. To that end we estimate\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/31-rate\_bias\_correction.R} (10.5281/zenodo.21808782)}} a correction factor $\widehat{c}_{xy}$ which, if multiplied with the single-age annual death counts, $\widehat{d}_{xy}$, yields the corrected counts:
 
 \begin{equation*}
   \widehat{d}_{xy}^\mathrm{corrected} = \widehat{c}_{xy}\cdot\widehat{d}_{xy}.
@@ -255,7 +255,7 @@ Figures \ref{fig:biascorrection-a} and \ref{fig:biascorrection-b} show the estim
 
 \subsection{Counterfactual mortality forecast}
 
-In order to calculate the life expectancy under continuation of pre-pandemic trends we forecast\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/40-counterfactual_projection.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/40-counterfactual\_projection.R}}} age-specific mortality rates over the years 2020-2024 using a Poisson-Lee-Carter model given the data available up to January 2020.
+In order to calculate the life expectancy under continuation of pre-pandemic trends we forecast\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/40-counterfactual\_projection.R} (10.5281/zenodo.21808782)}} age-specific mortality rates over the years 2020-2024 using a Poisson-Lee-Carter model given the data available up to January 2020.
 
 We fit a Poisson-Lee-Carter model \citep{Lee1992} where death counts at single age $x$ and single year $y$ are distributed
 
@@ -281,7 +281,7 @@ We estimate the variance and mean difference of the estimated year-on-year $\kap
 
 \subsection{Life table inference}
 
-We perform a parametric bootstrap of our life table estimates\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/50-estimation_and_inference.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/50-estimation\_and\_inference.R}}} based on 250 Poisson replicates of actual and expected age-specific death counts for any population under consideration (for brevity sex, country, and year indices are omitted in this section).
+We perform a parametric bootstrap of our life table estimates\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/50-estimation\_and\_inference.R} (10.5281/zenodo.21808782)}} based on 250 Poisson replicates of actual and expected age-specific death counts for any population under consideration (for brevity sex, country, and year indices are omitted in this section).
 
 $$
   d_{x}^\mathrm{actual} \sim \mathrm{Poisson}\left( \widehat{d}_{x}^\mathrm{corrected} \right) \\
@@ -361,13 +361,13 @@ Figure \ref{fig:pval} demonstrates the procedure.
 
 \subsection{Clustering of life expectancy deficits}\label{sec:clustering}
 
-We calculate time series of life expectancy deficits, $e_{0,y}^\mathrm{deficit}$, for years 2020 through 2024 by region. These series are then clustered\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/51-assign_clusters.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/51-assign\_clusters.R}}} into four groups: A) Early deficit (peak deficit in 2020 or 2021 without pronounced worsening in 2021), B) Second wave peak deficit (pronounced peak deficit in 2021), C) Late deficit (worsening of deficits starting 2022), and D) Prolonged deficit (deficits since 2020 without pronounced peak or trend). 
+We calculate time series of life expectancy deficits, $e_{0,y}^\mathrm{deficit}$, for years 2020 through 2024 by region. These series are then clustered\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/51-assign\_clusters.R} (10.5281/zenodo.21808782)}} into four groups: A) Early deficit (peak deficit in 2020 or 2021 without pronounced worsening in 2021), B) Second wave peak deficit (pronounced peak deficit in 2021), C) Late deficit (worsening of deficits starting 2022), and D) Prolonged deficit (deficits since 2020 without pronounced peak or trend). 
 
 The group assignment for each country's deficit trajectory is formalized by employing hierarchical clustering with a pre-specified cluster number of four. We cluster on deficit series for both sexes combined. Prior to clustering we derive three time series features for each region $c$: the range of the deficits, $r_c = \max\limits_y(e_{0,y,c}^\mathrm{deficit}) - \min\limits_y(e_{0,y,c}^\mathrm{deficit})$, the centered and range-normalized trajectory of deficits, $s_{y,c}=\left(e_{0,y,c}^\mathrm{deficit}-\underset{y}{\mathrm{mean}}(e_{0,y,c}^\mathrm{deficit})\right) / r_c$, and the first differences of $s_{y,c}$ over time. We then run the hierarchical clustering algorithm implemented in the R package \texttt{dtwclust} \citep{AlexisSarda-Espinosa2024} with Euclidean distance and Ward's minimum variance method on the combined vector of features across regions to determine each region's cluster. The resulting clustering captures the phenomenology of the four qualitative groups described above.
 
 \subsection{Age decomposition analysis}
 
-We perform the Arriaga decomposition \citep{Arriaga1984} to attribute life expectancy deficits to age-specific excess mortality\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/50-estimation_and_inference.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/50-estimation\_and\_inference.R}}}. As the Arriaga decomposition is analytic and can be expressed as a series of simple arithmetic operations it lends itself well to simulation-based inference where computation speed is vital. Based on the previously estimated life table quantities we calculate
+We perform the Arriaga decomposition \citep{Arriaga1984} to attribute life expectancy deficits to age-specific excess mortality\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/50-estimation\_and\_inference.R} (10.5281/zenodo.21808782)}}. As the Arriaga decomposition is analytic and can be expressed as a series of simple arithmetic operations it lends itself well to simulation-based inference where computation speed is vital. Based on the previously estimated life table quantities we calculate
 
 \begin{align*}
   {}_n\mathrm{DE}_x &= \left({}_nL_{x}^\mathrm{actual} / \ell_{x}^\mathrm{actual} -
@@ -392,7 +392,7 @@ $$
 
 \subsection{Benchmark tests}
 
-We compare\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/91-benchmark_check_e0.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/91-benchmark\_check\_e0.R}}} our life expectancy estimates to available estimates by Eurostat and the Human Mortality Database. As intended, our estimates are closely aligned with the HMD reported life expectancies. In some regions, Spain for example, small discrepancies exist between HMD's and Eurostat's estimates. However, the overall shape of the life expectancy trajectories is qualitatively the same under either set of estimates.
+We compare\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/91-benchmark\_check\_e0.R} (10.5281/zenodo.21808782)}} our life expectancy estimates to available estimates by Eurostat and the Human Mortality Database. As intended, our estimates are closely aligned with the HMD reported life expectancies. In some regions, Spain for example, small discrepancies exist between HMD's and Eurostat's estimates. However, the overall shape of the life expectancy trajectories is qualitatively the same under either set of estimates.
 
 \begin{figure}
     \centering
@@ -403,7 +403,7 @@ We compare\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/9
 
 \subsection{Alternative measures of excess mortality}
 
-In addition to the life expectancy deficit we calculate\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/92-sensitivity_check_excess_measures.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/92-sensitivity\_check\_excess\_measures.R}}} alternative measures of excess mortality as a sensitivity check.
+In addition to the life expectancy deficit we calculate\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/92-sensitivity\_check\_excess\_measures.R} (10.5281/zenodo.21808782)}} alternative measures of excess mortality as a sensitivity check.
 
 Excess deaths are the difference between actual and expected deaths,
 
@@ -474,7 +474,7 @@ The US is uniquely sensitive to the choice of fitting period due to a period of 
 
 \subsection{Sensitivity of results to choice of counterfactual}
 
-The choice of model for producing the counterfactual life expectancy under continuation of pre-pandemic trends influences life expectancy deficit estimates. Here we compare\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/95-sensitivity_check_model_choice.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/95-sensitivity\_check\_model\_choice.R}}} our results under three different counterfactuals a) the Lee-Carter forecasts used in the main text, b) a direct extrapolation of 2019 life expectancy under continuation of the mean annual changes observed over 2000-2019 (LE random walk with drift), and c) a log-linear extrapolation of age-specific death rates based on mean annual changes 2000-2019 (ASDR random walk with drift).
+The choice of model for producing the counterfactual life expectancy under continuation of pre-pandemic trends influences life expectancy deficit estimates. Here we compare\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/95-sensitivity\_check\_model\_choice.R} (10.5281/zenodo.21808782)}} our results under three different counterfactuals a) the Lee-Carter forecasts used in the main text, b) a direct extrapolation of 2019 life expectancy under continuation of the mean annual changes observed over 2000-2019 (LE random walk with drift), and c) a log-linear extrapolation of age-specific death rates based on mean annual changes 2000-2019 (ASDR random walk with drift).
 
 Figure \ref{fig:95-expected_by_model} displays the counterfactual life expectancy forecasts under different models. For the majority of locations the results are coherent. In countries where forecasts diverge noticeably, such as Estonia, Iceland, Israel, the Netherlands, Scotland, and the US, the Lee-Carter model is always the least optimistic one, i.e. it produced lower counterfactual life expectancies compared with the alternative approaches. This tendency of the Lee-Carter model to be conservative in its forecasts makes our findings of life expectancy deficits conservative as well. The deficits we find tend to be even larger under alternative models.
 
@@ -505,7 +505,7 @@ In Figure \ref{fig:95-deficit_cluster_by_model} we apply the same clustering as 
 
 \subsection{Sensitivity of results to choice of clustering procedure}
 
-To establish robustness, we compare the group assignment under three different clustering procedures\footnote{\href{https://github.com/jschoeley/e0deficit/blob/main/src/51-assign_clusters.R}{\texttt{https://github.com/jschoeley/e0deficit/blob/main/src/51-assign\_clusters.R}}}.
+To establish robustness, we compare the group assignment under three different clustering procedures\footnote{\href{https://doi.org/10.5281/zenodo.21808782}{\texttt{src/51-assign\_clusters.R} (10.5281/zenodo.21808782)}}.
 
 \emph{Hierarchical clustering}
 
