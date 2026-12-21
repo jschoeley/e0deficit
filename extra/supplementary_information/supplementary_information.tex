@@ -27,29 +27,152 @@
 
 \begin{document}
 
-%\begin{titlepage}
+\begin{titlepage}
 
-{\textbf{Title:}
-Methods protocol for counterfactual life table analysis of excess mortality
-\par\medskip}
-
-{\textbf{Authors:}
-Jonas Schöley$^{1}$
-\par\medskip}
-
-{\textbf{Affiliations:}\par
-$^1$ Max Planck Institute for Demographic Research; Rostock, Germany\par
-\par\medskip}
+{\LARGE\bf Supplementary information}
 
 \tableofcontents
 
-%\end{titlepage}
+\end{titlepage}
 
 %--- Text --------------------------------------------------------------
 
 \clearpage
 
-\section{Summary}
+\section{Additional results}
+
+% Values and displayed precision match Table S1 in the submission DOCX.
+% Numerical source: extra/source_data/tableS1.csv (both sexes combined).
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\led}[3]{\shortstack{$#1$\\$(#2)$\\$p#3$}}
+\begin{longtable}{@{}l*{6}{c}@{}}
+\caption{Annual and overall life expectancy deficits 2020 through 2024 for both sexes combined. Shown are the differences between actual and projected life expectancy for the years 2020 through 2024 across 34 high-income countries. 95\% prediction intervals are given in parenthesis. The p-value gives the probability of observing the given life expectancy deficit or higher had pre-pandemic mortality trends continued.}
+\label{tab:deficits}\\
+\toprule
+Country & 2020 & 2021 & 2022 & 2023 & 2024 & 2020--2024 \\
+\midrule
+\endfirsthead
+\multicolumn{7}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Country & 2020 & 2021 & 2022 & 2023 & 2024 & 2020--2024 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Austria & \led{-0.73}{-1.05; -0.45}{<0.001} & \led{-0.98}{-1.46; -0.55}{<0.001} & \led{-1.01}{-1.50; -0.51}{<0.001} & \led{-0.75}{-1.34; -0.19}{=0.004} & \led{-0.68}{-1.28; -0.06}{=0.020} & \led{-0.83}{-1.27; -0.38}{<0.001} \\
+\hline
+Belgium & \led{-1.22}{-1.52; -0.96}{<0.001} & \led{-0.55}{-0.95; -0.14}{=0.004} & \led{-0.69}{-1.24; -0.18}{<0.001} & \led{-0.49}{-1.09; 0.14}{=0.056} & \led{-0.47}{-1.07; 0.23}{=0.072} & \led{-0.70}{-1.14; -0.26}{<0.001} \\
+\hline
+Bulgaria & \led{-1.66}{-1.99; -1.33}{<0.001} & \led{-4.05}{-4.48; -3.58}{<0.001} & \led{-1.30}{-1.85; -0.82}{<0.001} & \led{0.12}{-0.49; 0.74}{=1.000} & \led{0.11}{-0.55; 0.73}{=1.000} & \led{-1.49}{-1.94; -1.04}{<0.001} \\
+\hline
+Chile & \led{-1.25}{-1.48; -1.01}{<0.001} & \led{-2.06}{-2.37; -1.78}{<0.001} & \led{-1.74}{-2.16; -1.37}{<0.001} & \led{-0.38}{-0.82; 0.06}{=0.040} & \led{-0.51}{-1.04; 0.01}{=0.020} & \led{-1.20}{-1.54; -0.89}{<0.001} \\
+\hline
+Croatia & \led{-0.93}{-1.34; -0.51}{<0.001} & \led{-2.02}{-2.65; -1.46}{<0.001} & \led{-0.97}{-1.65; -0.30}{<0.001} & \led{-0.12}{-0.90; 0.65}{=0.408} & \led{-0.05}{-0.93; 0.78}{=0.456} & \led{-0.86}{-1.41; -0.32}{=0.004} \\
+\hline
+Czech Republic & \led{-1.22}{-1.51; -0.92}{<0.001} & \led{-2.46}{-2.87; -2.02}{<0.001} & \led{-0.85}{-1.33; -0.34}{<0.001} & \led{-0.19}{-0.77; 0.38}{=0.248} & \led{-0.15}{-0.78; 0.52}{=0.324} & \led{-1.02}{-1.43; -0.58}{<0.001} \\
+\hline
+Denmark & \led{-0.05}{-0.29; 0.20}{=0.316} & \led{-0.39}{-0.67; -0.10}{<0.001} & \led{-0.73}{-1.11; -0.38}{<0.001} & \led{-0.57}{-1.01; -0.17}{<0.001} & \led{-0.40}{-0.91; 0.09}{=0.048} & \led{-0.43}{-0.73; -0.14}{<0.001} \\
+\hline
+England and Wales & \led{-1.22}{-1.48; -0.99}{<0.001} & \led{-1.13}{-1.54; -0.74}{<0.001} & \led{-0.80}{-1.30; -0.32}{<0.001} & \led{-0.80}{-1.42; -0.24}{=0.008} & \led{-0.39}{-1.03; 0.27}{=0.096} & \led{-0.87}{-1.31; -0.44}{<0.001} \\
+\hline
+Estonia & \led{-0.30}{-0.79; 0.21}{=0.100} & \led{-2.27}{-2.95; -1.43}{<0.001} & \led{-1.61}{-2.42; -0.75}{<0.001} & \led{-1.01}{-1.87; -0.12}{=0.012} & \led{-0.83}{-1.65; 0.12}{=0.056} & \led{-1.23}{-1.89; -0.59}{<0.001} \\
+\hline
+Finland & \led{-0.25}{-0.44; -0.01}{=0.012} & \led{-0.46}{-0.74; -0.21}{<0.001} & \led{-1.28}{-1.62; -0.95}{<0.001} & \led{-1.12}{-1.50; -0.75}{<0.001} & \led{-0.64}{-1.11; -0.22}{<0.001} & \led{-0.76}{-1.07; -0.50}{<0.001} \\
+\hline
+France & \led{-0.73}{-1.09; -0.32}{<0.001} & \led{-0.81}{-1.29; -0.27}{<0.001} & \led{-1.02}{-1.69; -0.33}{<0.001} & \led{-0.59}{-1.35; 0.20}{=0.076} & \led{-0.59}{-1.38; 0.16}{=0.088} & \led{-0.75}{-1.32; -0.20}{<0.001} \\
+\hline
+Germany & \led{-0.40}{-0.69; -0.08}{<0.001} & \led{-0.79}{-1.17; -0.38}{<0.001} & \led{-1.02}{-1.52; -0.59}{<0.001} & \led{-0.62}{-1.15; -0.10}{=0.012} & \led{-0.46}{-1.04; 0.12}{=0.084} & \led{-0.66}{-1.08; -0.25}{=0.004} \\
+\hline
+Greece & \led{-0.42}{-0.76; -0.08}{=0.012} & \led{-1.68}{-2.16; -1.22}{<0.001} & \led{-1.23}{-1.78; -0.67}{<0.001} & \led{-0.64}{-1.24; -0.06}{=0.016} & \led{-0.78}{-1.42; -0.11}{=0.016} & \led{-0.96}{-1.43; -0.49}{<0.001} \\
+\hline
+Hungary & \led{-0.91}{-1.19; -0.59}{<0.001} & \led{-2.62}{-3.05; -2.15}{<0.001} & \led{-0.93}{-1.41; -0.42}{<0.001} & \led{-0.12}{-0.70; 0.47}{=0.332} & \led{-0.05}{-0.69; 0.65}{=0.440} & \led{-0.96}{-1.36; -0.51}{<0.001} \\
+\hline
+Iceland & \led{-0.13}{-0.87; 0.58}{=0.308} & \led{-0.15}{-1.12; 0.78}{=0.360} & \led{-1.11}{-2.15; -0.02}{=0.024} & \led{-0.91}{-2.10; 0.39}{=0.080} & \led{-0.81}{-2.01; 0.63}{=0.116} & \led{-0.65}{-1.52; 0.29}{=0.100} \\
+\hline
+Israel & \led{-0.49}{-0.72; -0.25}{<0.001} & \led{-0.96}{-1.37; -0.59}{<0.001} & \led{-1.05}{-1.47; -0.66}{<0.001} & \led{-0.86}{-1.31; -0.38}{<0.001} & \led{-1.23}{-1.74; -0.69}{<0.001} & \led{-0.93}{-1.31; -0.56}{<0.001} \\
+\hline
+Italy & \led{-1.24}{-1.75; -0.72}{<0.001} & \led{-1.04}{-1.76; -0.32}{<0.001} & \led{-0.99}{-1.79; -0.12}{=0.008} & \led{-0.37}{-1.35; 0.60}{=0.220} & \led{-0.14}{-1.26; 1.03}{=0.396} & \led{-0.77}{-1.46; -0.03}{=0.020} \\
+\hline
+Japan & \led{0.14}{-0.03; 0.33}{=1.000} & \led{-0.14}{-0.41; 0.10}{=0.152} & \led{-0.80}{-1.11; -0.51}{<0.001} & \led{-0.91}{-1.28; -0.59}{<0.001} & \led{-1.07}{-1.49; -0.68}{<0.001} & \led{-0.57}{-0.82; -0.33}{<0.001} \\
+\hline
+Latvia & \led{-0.52}{-1.12; 0.04}{=0.040} & \led{-3.05}{-3.79; -2.19}{<0.001} & \led{-1.94}{-2.86; -1.02}{<0.001} & \led{-1.11}{-2.04; 0.01}{=0.028} & \led{-0.49}{-1.61; 0.73}{=0.212} & \led{-1.47}{-2.16; -0.60}{<0.001} \\
+\hline
+Lithuania & \led{-1.42}{-2.04; -0.74}{<0.001} & \led{-2.54}{-3.41; -1.73}{<0.001} & \led{-1.15}{-2.19; -0.18}{=0.004} & \led{0.31}{-0.82; 1.65}{=1.000} & \led{0.18}{-1.05; 1.38}{=1.000} & \led{-0.97}{-1.84; -0.10}{=0.016} \\
+\hline
+Luxembourg & \led{-0.74}{-1.43; -0.05}{=0.012} & \led{-0.47}{-1.39; 0.51}{=0.176} & \led{-0.38}{-1.55; 0.92}{=0.268} & \led{-0.26}{-1.46; 1.07}{=0.348} & \led{-0.47}{-1.81; 0.99}{=0.284} & \led{-0.47}{-1.37; 0.59}{=0.176} \\
+\hline
+Netherlands & \led{-0.87}{-1.11; -0.62}{<0.001} & \led{-1.09}{-1.41; -0.74}{<0.001} & \led{-1.01}{-1.45; -0.63}{<0.001} & \led{-1.01}{-1.50; -0.57}{<0.001} & \led{-1.08}{-1.65; -0.59}{<0.001} & \led{-1.01}{-1.33; -0.69}{<0.001} \\
+\hline
+Northern Ireland & \led{-1.04}{-1.40; -0.69}{<0.001} & \led{-1.23}{-1.69; -0.79}{<0.001} & \led{-0.75}{-1.35; -0.25}{=0.004} & \led{-0.64}{-1.27; -0.06}{=0.008} & \led{-1.33}{-2.02; -0.63}{<0.001} & \led{-1.00}{-1.47; -0.58}{<0.001} \\
+\hline
+Norway & \led{0.02}{-0.21; 0.25}{=1.000} & \led{-0.23}{-0.53; 0.10}{=0.076} & \led{-0.97}{-1.31; -0.63}{<0.001} & \led{-0.77}{-1.19; -0.34}{<0.001} & \led{-0.78}{-1.25; -0.33}{<0.001} & \led{-0.56}{-0.85; -0.26}{<0.001} \\
+\hline
+Poland & \led{-1.58}{-1.88; -1.26}{<0.001} & \led{-2.74}{-3.22; -2.31}{<0.001} & \led{-1.26}{-1.81; -0.72}{<0.001} & \led{-0.30}{-0.93; 0.34}{=0.172} & \led{-0.12}{-0.84; 0.52}{=0.348} & \led{-1.23}{-1.71; -0.77}{<0.001} \\
+\hline
+Portugal & \led{-0.91}{-1.24; -0.56}{<0.001} & \led{-1.10}{-1.61; -0.61}{<0.001} & \led{-1.05}{-1.65; -0.48}{<0.001} & \led{-0.72}{-1.46; -0.00}{=0.024} & \led{-0.66}{-1.42; 0.12}{=0.060} & \led{-0.89}{-1.39; -0.36}{<0.001} \\
+\hline
+Scotland & \led{-0.92}{-1.09; -0.70}{<0.001} & \led{-0.97}{-1.20; -0.71}{<0.001} & \led{-0.47}{-0.75; -0.22}{<0.001} & \led{-0.50}{-0.80; -0.18}{=0.004} & \led{0.00}{-0.33; 0.30}{=1.000} & \led{-0.57}{-0.78; -0.35}{<0.001} \\
+\hline
+Slovakia & \led{-0.95}{-1.27; -0.67}{<0.001} & \led{-3.40}{-3.80; -3.02}{<0.001} & \led{-1.24}{-1.71; -0.74}{<0.001} & \led{-0.36}{-0.87; 0.24}{=0.116} & \led{-0.21}{-0.86; 0.50}{=0.236} & \led{-1.30}{-1.70; -0.89}{<0.001} \\
+\hline
+Slovenia & \led{-1.23}{-1.61; -0.77}{<0.001} & \led{-1.25}{-1.86; -0.75}{<0.001} & \led{-0.82}{-1.49; -0.14}{=0.004} & \led{-0.38}{-1.20; 0.36}{=0.152} & \led{-0.22}{-1.03; 0.52}{=0.280} & \led{-0.80}{-1.34; -0.26}{<0.001} \\
+\hline
+Spain & \led{-1.50}{-1.82; -1.12}{<0.001} & \led{-0.95}{-1.37; -0.47}{<0.001} & \led{-1.09}{-1.69; -0.51}{<0.001} & \led{-0.54}{-1.22; 0.14}{=0.068} & \led{-0.46}{-1.15; 0.21}{=0.104} & \led{-0.92}{-1.41; -0.42}{<0.001} \\
+\hline
+Sweden & \led{-0.77}{-0.99; -0.55}{<0.001} & \led{-0.35}{-0.65; -0.04}{=0.020} & \led{-0.48}{-0.87; -0.10}{<0.001} & \led{-0.44}{-0.89; 0.02}{=0.024} & \led{-0.01}{-0.44; 0.45}{=0.456} & \led{-0.41}{-0.74; -0.10}{<0.001} \\
+\hline
+Switzerland & \led{-0.90}{-1.20; -0.60}{<0.001} & \led{-0.50}{-0.89; -0.13}{=0.008} & \led{-0.80}{-1.29; -0.29}{<0.001} & \led{-0.45}{-0.96; 0.02}{=0.024} & \led{-0.47}{-0.99; 0.16}{=0.056} & \led{-0.63}{-1.06; -0.25}{<0.001} \\
+\hline
+Taiwan & \led{0.39}{0.08; 0.68}{=1.000} & \led{-0.25}{-0.67; 0.18}{=0.104} & \led{-1.36}{-1.85; -0.82}{<0.001} & \led{-1.27}{-1.93; -0.67}{<0.001} & \led{-1.04}{-1.78; -0.27}{<0.001} & \led{-0.73}{-1.17; -0.27}{<0.001} \\
+\hline
+USA & \led{-2.18}{-2.33; -2.01}{<0.001} & \led{-2.90}{-3.13; -2.71}{<0.001} & \led{-1.92}{-2.17; -1.70}{<0.001} & \led{-1.04}{-1.37; -0.76}{<0.001} & \led{-0.55}{-0.94; -0.20}{<0.001} & \led{-1.73}{-1.97; -1.53}{<0.001} \\
+\end{longtable}
+\endgroup
+
+\begin{figure}
+    \centering
+    \includegraphics{61-e0deficitbysex.pdf}
+    \caption{Life expectancy deficit for 2020-2024 overall, by sex. The red dots refer to female, the blue dots to male deficits. Correspondingly, the colour of the connecting line indicates either excess female or excess male deficit.}
+    \label{fig:e0deficitbysex}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics{61-e0deficitbyyear_female.pdf}
+    \caption{Country rankings of female life expectancy deficits for each year in the interval 2020-2024 and in total. Shown are the sex differences in life expectancy deficits for 34 countries. A dark grey bar indicates a p-value of $\leq0.05$ for the probability that this deficit would be observed under the continuation of pre-pandemic trends.}
+    \label{fig:e0deficitbysex-female}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics{61-e0deficitbyyear_male.pdf}
+    \caption{Country rankings of male life expectancy deficits for each year in the interval 2020-2024 and in total. Shown are the sex differences in life expectancy deficits for 34 countries. A dark grey bar indicates a p-value of $\leq0.05$ for the probability that this deficit would be observed under the continuation of pre-pandemic trends.}
+    \label{fig:e0deficitbysex-male}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics{62-e0deficitage_female.pdf}
+    \caption{Age specific contributions to female annual life expectancy deficits 2020 through 2024 and for all years combined.}
+    \label{fig:62-e0deficitage-female}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics{62-e0deficitage_male.pdf}
+    \caption{Age specific contributions to male annual life expectancy deficits 2020 through 2024 and for all years combined.}
+    \label{fig:62-e0deficitage-male}
+\end{figure}
+
+\clearpage
+
+\section{Methods summary}
 
 We calculate life tables and associated life expectancies by sex for a selection of 34 countries for the years 2000 through 2024. For the years 2020 through 2024 we calculate counterfactual life expectancies based on the continuation of pre-pandemic mortality trends and derive associated life expectancy deficits -- the difference between actual and counterfactual life expectancy -- as an age-standardized and trend-adjusted measure of excess mortality.
 
