@@ -11,6 +11,7 @@ Supplementary figure and table numbers follow their order in
 | 2 | [SVG](figure2.svg) | [CSV](figure2.csv) | Typology of life expectancy deficit trajectories |
 | 3 | [SVG](figure3.svg) | [CSV](figure3.csv) | Annual and combined-period life expectancy deficits by country |
 | 4 | [SVG](figure4.svg) | [CSV](figure4.csv) | Age decomposition of life expectancy deficits |
+| 5 | [SVG](figure5.svg) | [CSV](figure5.csv) | Demonstration of possible life expectancy futures |
 | S1 | [SVG](figureS1.svg) | [CSV](figureS1.csv) | Overall life expectancy deficits by sex, 2020–2024 |
 | S2 | [SVG](figureS2.svg) | [CSV](figureS2.csv) | Annual and combined-period female life expectancy deficits |
 | S3 | [SVG](figureS3.svg) | [CSV](figureS3.csv) | Annual and combined-period male life expectancy deficits |
@@ -44,6 +45,7 @@ Supplementary figure and table numbers follow their order in
 | 2 | `out/60-e0deficittypology.csv`, exported by `src/60-plot_e0_trends.R` |
 | 3 | `out/61-e0deficitbyyear_total.csv`, exported by `src/61-plot_e0_deficits.R` |
 | 4 | `out/62-e0deficitage_total.csv`, exported by `src/62-plot_e0_deficits_age_decomposition.R` |
+| 5 | Illustration only |
 | S1 | `out/61-e0deficitbysex.csv` |
 | S2 | `out/61-e0deficitbyyear_female.csv` |
 | S3 | `out/61-e0deficitbyyear_male.csv` |
