@@ -43,9 +43,9 @@
 | S4 | `out/91-e0benchmark.xlsx`, the plotting-data workbook saved by `src/91-benchmark_check_e0.R` |
 | S5 | `out/92-excessmeasures20_24.csv` |
 | S6 | `out/60-e0deficittypology.csv`, also used for main-text Figure 2 |
-| S7 | `out/60-e0deficittypology.csv` at Git revision `15058cd4e0249b1b79e9d838f10ad2e774d01f52` on the `counterfactual` branch |
+| S7 | `extra/counterfactual_sensitivity/out/60-e0deficittypology.csv` |
 | S8 | `out/61-e0deficitbyyear_total.csv`, also used for main-text Figure 3 |
-| S9 | `out/61-e0deficitbyyear_total.csv` at Git revision `15058cd4e0249b1b79e9d838f10ad2e774d01f52` on the `counterfactual` branch |
+| S9 | `extra/counterfactual_sensitivity/out/61-e0deficitbyyear_total.csv` |
 | S10 | `out/95-expected_by_model.csv` |
 | S11 | `out/95-deficit_rank_by_model.csv` |
 | S12 | `out/95-deficit_cluster_by_model.csv` |

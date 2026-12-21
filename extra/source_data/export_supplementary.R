@@ -6,7 +6,7 @@
 # Init --------------------------------------------------------------------
 
 root <- '.'
-destination <- './doc/figure_repository'
+destination <- './extra/source_data'
 input <- function(path) file.path(root, path)
 output <- function(path) file.path(destination, path)
 
@@ -20,14 +20,6 @@ write_data <- function(data, number) {
 copy_data <- function(source, number) {
   stopifnot(file.copy(input(source), output(paste0('figureS', number, '.csv')),
                       overwrite = TRUE))
-}
-
-read_git_data <- function(path) {
-  csv <- system2('git', c('-C', shQuote(root), 'show',
-                          shQuote(paste0(fitting_10y_revision, ':', path))),
-                 stdout = TRUE)
-  if (!is.null(attr(csv, 'status'))) stop('Could not read Git source: ', path)
-  read.csv(text = paste(csv, collapse = '\n'), check.names = FALSE)
 }
 
 # Identify figures used in supplementary ----------------------------------
@@ -47,7 +39,7 @@ figures <- c(
   '95-deficit_cluster_by_model.pdf',
   '51-cluster_diagnostics.pdf'
 )
-tex <- readLines(input('doc/methods_protocol/e0deficit_methods_protocol.tex'))
+tex <- readLines(input('extra/supplementary_information/supplementary_information.tex'))
 included <- grep('^[[:space:]]*\\\\includegraphics', tex, value = TRUE)
 included <- sub('.*\\{([^}]+)\\}.*', '\\1', included)
 stopifnot(identical(included, unname(figures)))
@@ -56,7 +48,7 @@ stopifnot(identical(included, unname(figures)))
 
 # convert pdf's to svg's, don't convert png's
 for (i in seq_along(figures)) {
-  source <- input(file.path('doc/methods_protocol', figures[i]))
+  source <- input(file.path('extra/supplementary_information', figures[i]))
   if (grepl('\\.png$', source)) {
     stopifnot(file.copy(source, output(paste0('figureS', i, '.png')),
                         overwrite = TRUE))
@@ -94,19 +86,14 @@ copy_data('out/92-excessmeasures20_24.csv', 5)
 # S6: the 20-year version of the plot is just the one we use in the paper
 copy_data('out/60-e0deficittypology.csv', 6)
 
-# S7: the 10 year fitting periods figures have their data in a separate
-# git branch. We extract it from there.
-fitting_10y_revision <- '15058cd4e0249b1b79e9d838f10ad2e774d01f52'
-typology_10y <- read_git_data('out/60-e0deficittypology.csv')
-write_data(typology_10y, 7)
+# S7: use the local 10-year fitting period sensitivity results.
+copy_data('extra/counterfactual_sensitivity/out/60-e0deficittypology.csv', 7)
 
 # S8: the 20 year deficit by year is just the one we use in the paper
 copy_data('out/61-e0deficitbyyear_total.csv', 8)
 
-# S9: the 10 year fitting periods figures have their data in a separate
-# git branch. We extract it from there.
-annual_10y <- read_git_data('out/61-e0deficitbyyear_total.csv')
-write_data(annual_10y, 9)
+# S9: use the local 10-year fitting period sensitivity results.
+copy_data('extra/counterfactual_sensitivity/out/61-e0deficitbyyear_total.csv', 9)
 
 # S10,11,12, copy existing csv's
 copy_data('out/95-expected_by_model.csv', 10)
