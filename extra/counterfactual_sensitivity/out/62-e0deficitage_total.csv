@@ -1,0 +1,1153 @@
+group,region_iso,region_name_en,year,age_group,e0_cntrb_t_mean,region_ggflag
+A First wave peak,BE,Belgium,2020,0,0.021362,be
+A First wave peak,BE,Belgium,2020,20,-0.017292,be
+A First wave peak,BE,Belgium,2020,40,-0.129804,be
+A First wave peak,BE,Belgium,2020,60,-0.498995,be
+A First wave peak,BE,Belgium,2020,80,-0.598401,be
+A First wave peak,BE,Belgium,2020,100,-0.002771,be
+A First wave peak,BE,Belgium,2020-2024,0,0.00732,be
+A First wave peak,BE,Belgium,2020-2024,20,-0.038253,be
+A First wave peak,BE,Belgium,2020-2024,40,-0.136897,be
+A First wave peak,BE,Belgium,2020-2024,60,-0.279197,be
+A First wave peak,BE,Belgium,2020-2024,80,-0.24975,be
+A First wave peak,BE,Belgium,2020-2024,100,5.94e-4,be
+A First wave peak,BE,Belgium,2021,0,0.010825,be
+A First wave peak,BE,Belgium,2021,20,-0.044434,be
+A First wave peak,BE,Belgium,2021,40,-0.132833,be
+A First wave peak,BE,Belgium,2021,60,-0.311503,be
+A First wave peak,BE,Belgium,2021,80,-0.077967,be
+A First wave peak,BE,Belgium,2021,100,4.22e-4,be
+A First wave peak,BE,Belgium,2022,0,0.017015,be
+A First wave peak,BE,Belgium,2022,20,-0.03767,be
+A First wave peak,BE,Belgium,2022,40,-0.139963,be
+A First wave peak,BE,Belgium,2022,60,-0.265575,be
+A First wave peak,BE,Belgium,2022,80,-0.252975,be
+A First wave peak,BE,Belgium,2022,100,-0.00263,be
+A First wave peak,BE,Belgium,2023,0,0.004893,be
+A First wave peak,BE,Belgium,2023,20,-0.041699,be
+A First wave peak,BE,Belgium,2023,40,-0.17109,be
+A First wave peak,BE,Belgium,2023,60,-0.182602,be
+A First wave peak,BE,Belgium,2023,80,-0.099798,be
+A First wave peak,BE,Belgium,2023,100,0.017117,be
+A First wave peak,BE,Belgium,2024,0,-0.019385,be
+A First wave peak,BE,Belgium,2024,20,-0.050721,be
+A First wave peak,BE,Belgium,2024,40,-0.11107,be
+A First wave peak,BE,Belgium,2024,60,-0.140086,be
+A First wave peak,BE,Belgium,2024,80,-0.129948,be
+A First wave peak,BE,Belgium,2024,100,2.49e-4,be
+A First wave peak,CH,Switzerland,2020,0,-0.055686,ch
+A First wave peak,CH,Switzerland,2020,20,-0.022705,ch
+A First wave peak,CH,Switzerland,2020,40,-0.035371,ch
+A First wave peak,CH,Switzerland,2020,60,-0.268703,ch
+A First wave peak,CH,Switzerland,2020,80,-0.490583,ch
+A First wave peak,CH,Switzerland,2020,100,-0.001301,ch
+A First wave peak,CH,Switzerland,2020-2024,0,-0.037585,ch
+A First wave peak,CH,Switzerland,2020-2024,20,-0.035394,ch
+A First wave peak,CH,Switzerland,2020-2024,40,-0.066858,ch
+A First wave peak,CH,Switzerland,2020-2024,60,-0.184702,ch
+A First wave peak,CH,Switzerland,2020-2024,80,-0.236913,ch
+A First wave peak,CH,Switzerland,2020-2024,100,7.23e-4,ch
+A First wave peak,CH,Switzerland,2021,0,-0.011517,ch
+A First wave peak,CH,Switzerland,2021,20,-0.035666,ch
+A First wave peak,CH,Switzerland,2021,40,-0.066609,ch
+A First wave peak,CH,Switzerland,2021,60,-0.242127,ch
+A First wave peak,CH,Switzerland,2021,80,-0.102234,ch
+A First wave peak,CH,Switzerland,2021,100,0.002526,ch
+A First wave peak,CH,Switzerland,2022,0,-0.06112,ch
+A First wave peak,CH,Switzerland,2022,20,-0.041289,ch
+A First wave peak,CH,Switzerland,2022,40,-0.084261,ch
+A First wave peak,CH,Switzerland,2022,60,-0.221443,ch
+A First wave peak,CH,Switzerland,2022,80,-0.313535,ch
+A First wave peak,CH,Switzerland,2022,100,-0.001993,ch
+A First wave peak,CH,Switzerland,2023,0,-0.03177,ch
+A First wave peak,CH,Switzerland,2023,20,-0.037424,ch
+A First wave peak,CH,Switzerland,2023,40,-0.053127,ch
+A First wave peak,CH,Switzerland,2023,60,-0.075781,ch
+A First wave peak,CH,Switzerland,2023,80,-0.168708,ch
+A First wave peak,CH,Switzerland,2023,100,7.5e-4,ch
+A First wave peak,CH,Switzerland,2024,0,-0.028518,ch
+A First wave peak,CH,Switzerland,2024,20,-0.039877,ch
+A First wave peak,CH,Switzerland,2024,40,-0.093382,ch
+A First wave peak,CH,Switzerland,2024,60,-0.11476,ch
+A First wave peak,CH,Switzerland,2024,80,-0.085633,ch
+A First wave peak,CH,Switzerland,2024,100,0.005931,ch
+A First wave peak,ES,Spain,2020,0,-0.005444,es
+A First wave peak,ES,Spain,2020,20,-0.059342,es
+A First wave peak,ES,Spain,2020,40,-0.127922,es
+A First wave peak,ES,Spain,2020,60,-0.58324,es
+A First wave peak,ES,Spain,2020,80,-0.641438,es
+A First wave peak,ES,Spain,2020,100,-0.005009,es
+A First wave peak,ES,Spain,2020-2024,0,-0.05008,es
+A First wave peak,ES,Spain,2020-2024,20,-0.071862,es
+A First wave peak,ES,Spain,2020-2024,40,-0.081398,es
+A First wave peak,ES,Spain,2020-2024,60,-0.31583,es
+A First wave peak,ES,Spain,2020-2024,80,-0.268286,es
+A First wave peak,ES,Spain,2020-2024,100,-0.001919,es
+A First wave peak,ES,Spain,2021,0,-0.037409,es
+A First wave peak,ES,Spain,2021,20,-0.068013,es
+A First wave peak,ES,Spain,2021,40,-0.100979,es
+A First wave peak,ES,Spain,2021,60,-0.41643,es
+A First wave peak,ES,Spain,2021,80,-0.223508,es
+A First wave peak,ES,Spain,2021,100,-0.00301,es
+A First wave peak,ES,Spain,2022,0,-0.067074,es
+A First wave peak,ES,Spain,2022,20,-0.077063,es
+A First wave peak,ES,Spain,2022,40,-0.098786,es
+A First wave peak,ES,Spain,2022,60,-0.3721,es
+A First wave peak,ES,Spain,2022,80,-0.333672,es
+A First wave peak,ES,Spain,2022,100,-0.004549,es
+A First wave peak,ES,Spain,2023,0,-0.053629,es
+A First wave peak,ES,Spain,2023,20,-0.074379,es
+A First wave peak,ES,Spain,2023,40,-0.044319,es
+A First wave peak,ES,Spain,2023,60,-0.158014,es
+A First wave peak,ES,Spain,2023,80,-0.050424,es
+A First wave peak,ES,Spain,2023,100,0.002506,es
+A First wave peak,ES,Spain,2024,0,-0.09206,es
+A First wave peak,ES,Spain,2024,20,-0.081516,es
+A First wave peak,ES,Spain,2024,40,-0.035289,es
+A First wave peak,ES,Spain,2024,60,-0.045124,es
+A First wave peak,ES,Spain,2024,80,-0.017005,es
+A First wave peak,ES,Spain,2024,100,0.005579,es
+A First wave peak,GB-EAW,England and Wales,2020,0,0.013474,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020,20,-0.012701,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020,40,-0.228318,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020,60,-0.530826,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020,80,-0.450848,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020,100,-0.001328,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,0,-0.02612,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,20,-0.037517,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,40,-0.224637,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,60,-0.355483,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,80,-0.220526,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2020-2024,100,-0.001843,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,0,-0.033168,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,20,-0.060745,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,40,-0.303401,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,60,-0.493719,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,80,-0.236196,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2021,100,-0.001378,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,0,-0.040785,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,20,-0.035453,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,40,-0.193843,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,60,-0.310311,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,80,-0.210713,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2022,100,-0.002603,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,0,-0.036753,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,20,-0.047825,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,40,-0.222521,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,60,-0.307885,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,80,-0.1772,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2023,100,-0.002502,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,0,-0.036321,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,20,-0.031598,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,40,-0.170221,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,60,-0.141843,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,80,-0.005284,gb-eaw
+A First wave peak,GB-EAW,England and Wales,2024,100,-0.001252,gb-eaw
+A First wave peak,IT,Italy,2020,0,0.025843,it
+A First wave peak,IT,Italy,2020,20,-0.004027,it
+A First wave peak,IT,Italy,2020,40,-0.104382,it
+A First wave peak,IT,Italy,2020,60,-0.599965,it
+A First wave peak,IT,Italy,2020,80,-0.543269,it
+A First wave peak,IT,Italy,2020,100,-0.003106,it
+A First wave peak,IT,Italy,2020-2024,0,-3.71e-4,it
+A First wave peak,IT,Italy,2020-2024,20,-0.028215,it
+A First wave peak,IT,Italy,2020-2024,40,-0.07336,it
+A First wave peak,IT,Italy,2020-2024,60,-0.337293,it
+A First wave peak,IT,Italy,2020-2024,80,-0.325691,it
+A First wave peak,IT,Italy,2020-2024,100,0.00121,it
+A First wave peak,IT,Italy,2021,0,4.03e-4,it
+A First wave peak,IT,Italy,2021,20,-0.038647,it
+A First wave peak,IT,Italy,2021,40,-0.129296,it
+A First wave peak,IT,Italy,2021,60,-0.528364,it
+A First wave peak,IT,Italy,2021,80,-0.340395,it
+A First wave peak,IT,Italy,2021,100,0.001218,it
+A First wave peak,IT,Italy,2022,0,0.007934,it
+A First wave peak,IT,Italy,2022,20,-0.035745,it
+A First wave peak,IT,Italy,2022,40,-0.086185,it
+A First wave peak,IT,Italy,2022,60,-0.391176,it
+A First wave peak,IT,Italy,2022,80,-0.474122,it
+A First wave peak,IT,Italy,2022,100,-9.8e-4,it
+A First wave peak,IT,Italy,2023,0,-0.016133,it
+A First wave peak,IT,Italy,2023,20,-0.032323,it
+A First wave peak,IT,Italy,2023,40,-0.034725,it
+A First wave peak,IT,Italy,2023,60,-0.131393,it
+A First wave peak,IT,Italy,2023,80,-0.164565,it
+A First wave peak,IT,Italy,2023,100,0.005752,it
+A First wave peak,IT,Italy,2024,0,-0.022899,it
+A First wave peak,IT,Italy,2024,20,-0.031078,it
+A First wave peak,IT,Italy,2024,40,-0.007789,it
+A First wave peak,IT,Italy,2024,60,-0.021183,it
+A First wave peak,IT,Italy,2024,80,-0.063063,it
+A First wave peak,IT,Italy,2024,100,0.006858,it
+A First wave peak,LU,Luxembourg,2020,0,-0.033533,lu
+A First wave peak,LU,Luxembourg,2020,20,0.016351,lu
+A First wave peak,LU,Luxembourg,2020,40,-0.106826,lu
+A First wave peak,LU,Luxembourg,2020,60,-0.156818,lu
+A First wave peak,LU,Luxembourg,2020,80,-0.357577,lu
+A First wave peak,LU,Luxembourg,2020,100,-0.003498,lu
+A First wave peak,LU,Luxembourg,2020-2024,0,0.075332,lu
+A First wave peak,LU,Luxembourg,2020-2024,20,-0.002211,lu
+A First wave peak,LU,Luxembourg,2020-2024,40,-0.11631,lu
+A First wave peak,LU,Luxembourg,2020-2024,60,0.030703,lu
+A First wave peak,LU,Luxembourg,2020-2024,80,-0.225633,lu
+A First wave peak,LU,Luxembourg,2020-2024,100,-9.47e-4,lu
+A First wave peak,LU,Luxembourg,2021,0,0.142987,lu
+A First wave peak,LU,Luxembourg,2021,20,0.025513,lu
+A First wave peak,LU,Luxembourg,2021,40,-0.164175,lu
+A First wave peak,LU,Luxembourg,2021,60,-0.11106,lu
+A First wave peak,LU,Luxembourg,2021,80,-0.218531,lu
+A First wave peak,LU,Luxembourg,2021,100,0.005556,lu
+A First wave peak,LU,Luxembourg,2022,0,0.1282,lu
+A First wave peak,LU,Luxembourg,2022,20,-0.046918,lu
+A First wave peak,LU,Luxembourg,2022,40,-0.064888,lu
+A First wave peak,LU,Luxembourg,2022,60,0.041913,lu
+A First wave peak,LU,Luxembourg,2022,80,-0.219129,lu
+A First wave peak,LU,Luxembourg,2022,100,0.007542,lu
+A First wave peak,LU,Luxembourg,2023,0,0.088649,lu
+A First wave peak,LU,Luxembourg,2023,20,0.004313,lu
+A First wave peak,LU,Luxembourg,2023,40,-0.099387,lu
+A First wave peak,LU,Luxembourg,2023,60,0.161075,lu
+A First wave peak,LU,Luxembourg,2023,80,-0.117385,lu
+A First wave peak,LU,Luxembourg,2023,100,-0.00396,lu
+A First wave peak,LU,Luxembourg,2024,0,0.05055,lu
+A First wave peak,LU,Luxembourg,2024,20,-0.008057,lu
+A First wave peak,LU,Luxembourg,2024,40,-0.146048,lu
+A First wave peak,LU,Luxembourg,2024,60,0.201816,lu
+A First wave peak,LU,Luxembourg,2024,80,-0.203973,lu
+A First wave peak,LU,Luxembourg,2024,100,0.004015,lu
+A First wave peak,SE,Sweden,2020,0,-0.035356,se
+A First wave peak,SE,Sweden,2020,20,0.049815,se
+A First wave peak,SE,Sweden,2020,40,-0.064543,se
+A First wave peak,SE,Sweden,2020,60,-0.293999,se
+A First wave peak,SE,Sweden,2020,80,-0.385828,se
+A First wave peak,SE,Sweden,2020,100,-0.002417,se
+A First wave peak,SE,Sweden,2020-2024,0,-0.016517,se
+A First wave peak,SE,Sweden,2020-2024,20,0.067264,se
+A First wave peak,SE,Sweden,2020-2024,40,-0.064715,se
+A First wave peak,SE,Sweden,2020-2024,60,-0.19758,se
+A First wave peak,SE,Sweden,2020-2024,80,-0.165783,se
+A First wave peak,SE,Sweden,2020-2024,100,-9.7e-4,se
+A First wave peak,SE,Sweden,2021,0,0.004226,se
+A First wave peak,SE,Sweden,2021,20,0.046892,se
+A First wave peak,SE,Sweden,2021,40,-0.079279,se
+A First wave peak,SE,Sweden,2021,60,-0.225056,se
+A First wave peak,SE,Sweden,2021,80,-0.066656000000000007,se
+A First wave peak,SE,Sweden,2021,100,0.00124,se
+A First wave peak,SE,Sweden,2022,0,-0.017964,se
+A First wave peak,SE,Sweden,2022,20,0.064065,se
+A First wave peak,SE,Sweden,2022,40,-0.062851,se
+A First wave peak,SE,Sweden,2022,60,-0.221094,se
+A First wave peak,SE,Sweden,2022,80,-0.205299,se
+A First wave peak,SE,Sweden,2022,100,-0.002221,se
+A First wave peak,SE,Sweden,2023,0,-0.02217,se
+A First wave peak,SE,Sweden,2023,20,0.050524,se
+A First wave peak,SE,Sweden,2023,40,-0.082532,se
+A First wave peak,SE,Sweden,2023,60,-0.205455,se
+A First wave peak,SE,Sweden,2023,80,-0.14117,se
+A First wave peak,SE,Sweden,2023,100,-0.002673,se
+A First wave peak,SE,Sweden,2024,0,-0.011127,se
+A First wave peak,SE,Sweden,2024,20,0.126353,se
+A First wave peak,SE,Sweden,2024,40,-0.035094,se
+A First wave peak,SE,Sweden,2024,60,-0.037076,se
+A First wave peak,SE,Sweden,2024,80,-0.018386,se
+A First wave peak,SE,Sweden,2024,100,0.00325,se
+A First wave peak,SI,Slovenia,2020,0,-0.020023,si
+A First wave peak,SI,Slovenia,2020,20,0.040831,si
+A First wave peak,SI,Slovenia,2020,40,-0.160256,si
+A First wave peak,SI,Slovenia,2020,60,-0.401927,si
+A First wave peak,SI,Slovenia,2020,80,-0.624402,si
+A First wave peak,SI,Slovenia,2020,100,-0.005248,si
+A First wave peak,SI,Slovenia,2020-2024,0,-0.032594,si
+A First wave peak,SI,Slovenia,2020-2024,20,0.0139,si
+A First wave peak,SI,Slovenia,2020-2024,40,-0.152176,si
+A First wave peak,SI,Slovenia,2020-2024,60,-0.23997,si
+A First wave peak,SI,Slovenia,2020-2024,80,-0.259926,si
+A First wave peak,SI,Slovenia,2020-2024,100,-0.003468,si
+A First wave peak,SI,Slovenia,2021,0,-0.082334,si
+A First wave peak,SI,Slovenia,2021,20,0.032689,si
+A First wave peak,SI,Slovenia,2021,40,-0.243053,si
+A First wave peak,SI,Slovenia,2021,60,-0.576661,si
+A First wave peak,SI,Slovenia,2021,80,-0.292142,si
+A First wave peak,SI,Slovenia,2021,100,-0.002901,si
+A First wave peak,SI,Slovenia,2022,0,-0.05213,si
+A First wave peak,SI,Slovenia,2022,20,-0.03527,si
+A First wave peak,SI,Slovenia,2022,40,-0.127329,si
+A First wave peak,SI,Slovenia,2022,60,-0.224559,si
+A First wave peak,SI,Slovenia,2022,80,-0.244482,si
+A First wave peak,SI,Slovenia,2022,100,-0.002816,si
+A First wave peak,SI,Slovenia,2023,0,-4.97e-4,si
+A First wave peak,SI,Slovenia,2023,20,0.015303,si
+A First wave peak,SI,Slovenia,2023,40,-0.148485,si
+A First wave peak,SI,Slovenia,2023,60,-0.050373,si
+A First wave peak,SI,Slovenia,2023,80,-0.023029,si
+A First wave peak,SI,Slovenia,2023,100,-9.54e-4,si
+A First wave peak,SI,Slovenia,2024,0,-0.001587,si
+A First wave peak,SI,Slovenia,2024,20,0.013511,si
+A First wave peak,SI,Slovenia,2024,40,-0.075657,si
+A First wave peak,SI,Slovenia,2024,60,0.076251,si
+A First wave peak,SI,Slovenia,2024,80,-0.015046,si
+A First wave peak,SI,Slovenia,2024,100,7.78e-4,si
+B Second wave peak,BG,Bulgaria,2020,0,0.085435,bg
+B Second wave peak,BG,Bulgaria,2020,20,-0.049805,bg
+B Second wave peak,BG,Bulgaria,2020,40,-0.44073,bg
+B Second wave peak,BG,Bulgaria,2020,60,-0.957556,bg
+B Second wave peak,BG,Bulgaria,2020,80,-0.203852,bg
+B Second wave peak,BG,Bulgaria,2020,100,-7.76e-4,bg
+B Second wave peak,BG,Bulgaria,2020-2024,0,0.003682,bg
+B Second wave peak,BG,Bulgaria,2020-2024,20,-0.057706,bg
+B Second wave peak,BG,Bulgaria,2020-2024,40,-0.259085,bg
+B Second wave peak,BG,Bulgaria,2020-2024,60,-0.783989,bg
+B Second wave peak,BG,Bulgaria,2020-2024,80,-0.202331,bg
+B Second wave peak,BG,Bulgaria,2020-2024,100,-0.001138,bg
+B Second wave peak,BG,Bulgaria,2021,0,-0.045211,bg
+B Second wave peak,BG,Bulgaria,2021,20,-0.269894,bg
+B Second wave peak,BG,Bulgaria,2021,40,-0.946732,bg
+B Second wave peak,BG,Bulgaria,2021,60,-2.033199,bg
+B Second wave peak,BG,Bulgaria,2021,80,-0.563143,bg
+B Second wave peak,BG,Bulgaria,2021,100,-4.71e-4,bg
+B Second wave peak,BG,Bulgaria,2022,0,0.010599,bg
+B Second wave peak,BG,Bulgaria,2022,20,-0.019447,bg
+B Second wave peak,BG,Bulgaria,2022,40,-0.128195,bg
+B Second wave peak,BG,Bulgaria,2022,60,-0.686622,bg
+B Second wave peak,BG,Bulgaria,2022,80,-0.286418,bg
+B Second wave peak,BG,Bulgaria,2022,100,-0.001026,bg
+B Second wave peak,BG,Bulgaria,2023,0,-0.052724,bg
+B Second wave peak,BG,Bulgaria,2023,20,0.038725,bg
+B Second wave peak,BG,Bulgaria,2023,40,0.207421,bg
+B Second wave peak,BG,Bulgaria,2023,60,0.066972,bg
+B Second wave peak,BG,Bulgaria,2023,80,0.098825,bg
+B Second wave peak,BG,Bulgaria,2023,100,-0.001643,bg
+B Second wave peak,BG,Bulgaria,2024,0,0.021944,bg
+B Second wave peak,BG,Bulgaria,2024,20,0.033615,bg
+B Second wave peak,BG,Bulgaria,2024,40,0.149222,bg
+B Second wave peak,BG,Bulgaria,2024,60,0.064796,bg
+B Second wave peak,BG,Bulgaria,2024,80,0.12601,bg
+B Second wave peak,BG,Bulgaria,2024,100,-0.001907,bg
+B Second wave peak,CZ,Czech Republic,2020,0,0.046939,cz
+B Second wave peak,CZ,Czech Republic,2020,20,-0.028555,cz
+B Second wave peak,CZ,Czech Republic,2020,40,-0.182849,cz
+B Second wave peak,CZ,Czech Republic,2020,60,-0.55412,cz
+B Second wave peak,CZ,Czech Republic,2020,80,-0.438475,cz
+B Second wave peak,CZ,Czech Republic,2020,100,-0.001689,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,0,0.031267,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,20,-0.048178,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,40,-0.235594,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,60,-0.403989,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,80,-0.231319,cz
+B Second wave peak,CZ,Czech Republic,2020-2024,100,-0.002101,cz
+B Second wave peak,CZ,Czech Republic,2021,0,0.030435,cz
+B Second wave peak,CZ,Czech Republic,2021,20,-0.074028,cz
+B Second wave peak,CZ,Czech Republic,2021,40,-0.502149,cz
+B Second wave peak,CZ,Czech Republic,2021,60,-1.297503,cz
+B Second wave peak,CZ,Czech Republic,2021,80,-0.504749,cz
+B Second wave peak,CZ,Czech Republic,2021,100,-0.001474,cz
+B Second wave peak,CZ,Czech Republic,2022,0,0.013123,cz
+B Second wave peak,CZ,Czech Republic,2022,20,-0.05984,cz
+B Second wave peak,CZ,Czech Republic,2022,40,-0.187632,cz
+B Second wave peak,CZ,Czech Republic,2022,60,-0.253672,cz
+B Second wave peak,CZ,Czech Republic,2022,80,-0.233709,cz
+B Second wave peak,CZ,Czech Republic,2022,100,-0.002343,cz
+B Second wave peak,CZ,Czech Republic,2023,0,0.047034,cz
+B Second wave peak,CZ,Czech Republic,2023,20,-0.033041,cz
+B Second wave peak,CZ,Czech Republic,2023,40,-0.140011,cz
+B Second wave peak,CZ,Czech Republic,2023,60,0.068005,cz
+B Second wave peak,CZ,Czech Republic,2023,80,0.02617,cz
+B Second wave peak,CZ,Czech Republic,2023,100,-0.002387,cz
+B Second wave peak,CZ,Czech Republic,2024,0,0.022602,cz
+B Second wave peak,CZ,Czech Republic,2024,20,-0.04508,cz
+B Second wave peak,CZ,Czech Republic,2024,40,-0.160759,cz
+B Second wave peak,CZ,Czech Republic,2024,60,0.152458,cz
+B Second wave peak,CZ,Czech Republic,2024,80,0.075291,cz
+B Second wave peak,CZ,Czech Republic,2024,100,-0.002557,cz
+B Second wave peak,EE,Estonia,2020,0,0.065558,ee
+B Second wave peak,EE,Estonia,2020,20,0.048196,ee
+B Second wave peak,EE,Estonia,2020,40,-0.238101,ee
+B Second wave peak,EE,Estonia,2020,60,-0.144131,ee
+B Second wave peak,EE,Estonia,2020,80,-0.04065,ee
+B Second wave peak,EE,Estonia,2020,100,6.36e-4,ee
+B Second wave peak,EE,Estonia,2020-2024,0,-0.038461,ee
+B Second wave peak,EE,Estonia,2020-2024,20,-0.106466,ee
+B Second wave peak,EE,Estonia,2020-2024,40,-0.343176,ee
+B Second wave peak,EE,Estonia,2020-2024,60,-0.419113,ee
+B Second wave peak,EE,Estonia,2020-2024,80,-0.260644,ee
+B Second wave peak,EE,Estonia,2020-2024,100,7.98e-4,ee
+B Second wave peak,EE,Estonia,2021,0,-0.087287,ee
+B Second wave peak,EE,Estonia,2021,20,-0.127875,ee
+B Second wave peak,EE,Estonia,2021,40,-0.466036,ee
+B Second wave peak,EE,Estonia,2021,60,-1.016981,ee
+B Second wave peak,EE,Estonia,2021,80,-0.525281,ee
+B Second wave peak,EE,Estonia,2021,100,-0.001656,ee
+B Second wave peak,EE,Estonia,2022,0,-0.079548,ee
+B Second wave peak,EE,Estonia,2022,20,-0.151861,ee
+B Second wave peak,EE,Estonia,2022,40,-0.38833,ee
+B Second wave peak,EE,Estonia,2022,60,-0.52293,ee
+B Second wave peak,EE,Estonia,2022,80,-0.402142,ee
+B Second wave peak,EE,Estonia,2022,100,-2.91e-4,ee
+B Second wave peak,EE,Estonia,2023,0,-0.074183,ee
+B Second wave peak,EE,Estonia,2023,20,-0.17435,ee
+B Second wave peak,EE,Estonia,2023,40,-0.339007,ee
+B Second wave peak,EE,Estonia,2023,60,-0.167313,ee
+B Second wave peak,EE,Estonia,2023,80,-0.168667,ee
+B Second wave peak,EE,Estonia,2023,100,0.005036,ee
+B Second wave peak,EE,Estonia,2024,0,-0.006453,ee
+B Second wave peak,EE,Estonia,2024,20,-0.128977,ee
+B Second wave peak,EE,Estonia,2024,40,-0.275317,ee
+B Second wave peak,EE,Estonia,2024,60,-0.198352,ee
+B Second wave peak,EE,Estonia,2024,80,-0.106189,ee
+B Second wave peak,EE,Estonia,2024,100,0.005938,ee
+B Second wave peak,GR,Greece,2020,0,0.083268,gr
+B Second wave peak,GR,Greece,2020,20,-0.001783,gr
+B Second wave peak,GR,Greece,2020,40,-0.036368,gr
+B Second wave peak,GR,Greece,2020,60,-0.241139,gr
+B Second wave peak,GR,Greece,2020,80,-0.138823,gr
+B Second wave peak,GR,Greece,2020,100,-0.00233,gr
+B Second wave peak,GR,Greece,2020-2024,0,0.036676,gr
+B Second wave peak,GR,Greece,2020-2024,20,-0.079164,gr
+B Second wave peak,GR,Greece,2020-2024,40,-0.101493,gr
+B Second wave peak,GR,Greece,2020-2024,60,-0.412829,gr
+B Second wave peak,GR,Greece,2020-2024,80,-0.1929,gr
+B Second wave peak,GR,Greece,2020-2024,100,-0.003329,gr
+B Second wave peak,GR,Greece,2021,0,0.044959,gr
+B Second wave peak,GR,Greece,2021,20,-0.104076,gr
+B Second wave peak,GR,Greece,2021,40,-0.310328,gr
+B Second wave peak,GR,Greece,2021,60,-0.800106,gr
+B Second wave peak,GR,Greece,2021,80,-0.35969,gr
+B Second wave peak,GR,Greece,2021,100,-0.003302,gr
+B Second wave peak,GR,Greece,2022,0,0.074368,gr
+B Second wave peak,GR,Greece,2022,20,-0.100655,gr
+B Second wave peak,GR,Greece,2022,40,-0.107797,gr
+B Second wave peak,GR,Greece,2022,60,-0.49538,gr
+B Second wave peak,GR,Greece,2022,80,-0.383123,gr
+B Second wave peak,GR,Greece,2022,100,-0.004141,gr
+B Second wave peak,GR,Greece,2023,0,0.037189,gr
+B Second wave peak,GR,Greece,2023,20,-0.104821,gr
+B Second wave peak,GR,Greece,2023,40,-0.02334,gr
+B Second wave peak,GR,Greece,2023,60,-0.240697,gr
+B Second wave peak,GR,Greece,2023,80,-0.039658,gr
+B Second wave peak,GR,Greece,2023,100,-0.002099,gr
+B Second wave peak,GR,Greece,2024,0,-0.071099,gr
+B Second wave peak,GR,Greece,2024,20,-0.091352,gr
+B Second wave peak,GR,Greece,2024,40,-0.02153,gr
+B Second wave peak,GR,Greece,2024,60,-0.260765,gr
+B Second wave peak,GR,Greece,2024,80,-0.004425,gr
+B Second wave peak,GR,Greece,2024,100,-0.003888,gr
+B Second wave peak,HR,Croatia,2020,0,0.011271,hr
+B Second wave peak,HR,Croatia,2020,20,-0.026408,hr
+B Second wave peak,HR,Croatia,2020,40,-0.105865,hr
+B Second wave peak,HR,Croatia,2020,60,-0.55223,hr
+B Second wave peak,HR,Croatia,2020,80,-0.197523,hr
+B Second wave peak,HR,Croatia,2020,100,-0.001181,hr
+B Second wave peak,HR,Croatia,2020-2024,0,0.057225,hr
+B Second wave peak,HR,Croatia,2020-2024,20,-0.044229,hr
+B Second wave peak,HR,Croatia,2020-2024,40,-0.186187,hr
+B Second wave peak,HR,Croatia,2020-2024,60,-0.508418,hr
+B Second wave peak,HR,Croatia,2020-2024,80,-0.125057,hr
+B Second wave peak,HR,Croatia,2020-2024,100,-5.32e-4,hr
+B Second wave peak,HR,Croatia,2021,0,0.030805,hr
+B Second wave peak,HR,Croatia,2021,20,-0.075447,hr
+B Second wave peak,HR,Croatia,2021,40,-0.437327,hr
+B Second wave peak,HR,Croatia,2021,60,-1.068527,hr
+B Second wave peak,HR,Croatia,2021,80,-0.405561,hr
+B Second wave peak,HR,Croatia,2021,100,-8.7e-4,hr
+B Second wave peak,HR,Croatia,2022,0,0.041114,hr
+B Second wave peak,HR,Croatia,2022,20,-0.064776,hr
+B Second wave peak,HR,Croatia,2022,40,-0.152168,hr
+B Second wave peak,HR,Croatia,2022,60,-0.517455,hr
+B Second wave peak,HR,Croatia,2022,80,-0.220795,hr
+B Second wave peak,HR,Croatia,2022,100,-0.001674,hr
+B Second wave peak,HR,Croatia,2023,0,0.075075,hr
+B Second wave peak,HR,Croatia,2023,20,-0.033133,hr
+B Second wave peak,HR,Croatia,2023,40,-0.133425,hr
+B Second wave peak,HR,Croatia,2023,60,-0.192991,hr
+B Second wave peak,HR,Croatia,2023,80,0.209712,hr
+B Second wave peak,HR,Croatia,2023,100,0.00406,hr
+B Second wave peak,HR,Croatia,2024,0,0.13576,hr
+B Second wave peak,HR,Croatia,2024,20,-0.018719,hr
+B Second wave peak,HR,Croatia,2024,40,-0.084251,hr
+B Second wave peak,HR,Croatia,2024,60,-0.13546,hr
+B Second wave peak,HR,Croatia,2024,80,0.101274,hr
+B Second wave peak,HR,Croatia,2024,100,3.88e-4,hr
+B Second wave peak,HU,Hungary,2020,0,0.025534,hu
+B Second wave peak,HU,Hungary,2020,20,-0.056819,hu
+B Second wave peak,HU,Hungary,2020,40,-0.1975,hu
+B Second wave peak,HU,Hungary,2020,60,-0.517603,hu
+B Second wave peak,HU,Hungary,2020,80,-0.183444,hu
+B Second wave peak,HU,Hungary,2020,100,0.002764,hu
+B Second wave peak,HU,Hungary,2020-2024,0,-1.18e-4,hu
+B Second wave peak,HU,Hungary,2020-2024,20,-0.091567,hu
+B Second wave peak,HU,Hungary,2020-2024,40,-0.267336,hu
+B Second wave peak,HU,Hungary,2020-2024,60,-0.512389,hu
+B Second wave peak,HU,Hungary,2020-2024,80,-0.100337,hu
+B Second wave peak,HU,Hungary,2020-2024,100,0.003665,hu
+B Second wave peak,HU,Hungary,2021,0,-0.00371,hu
+B Second wave peak,HU,Hungary,2021,20,-0.198596,hu
+B Second wave peak,HU,Hungary,2021,40,-0.787485,hu
+B Second wave peak,HU,Hungary,2021,60,-1.309191,hu
+B Second wave peak,HU,Hungary,2021,80,-0.320723,hu
+B Second wave peak,HU,Hungary,2021,100,0.002122,hu
+B Second wave peak,HU,Hungary,2022,0,-0.01582,hu
+B Second wave peak,HU,Hungary,2022,20,-0.069603,hu
+B Second wave peak,HU,Hungary,2022,40,-0.249471,hu
+B Second wave peak,HU,Hungary,2022,60,-0.46522,hu
+B Second wave peak,HU,Hungary,2022,80,-0.138991,hu
+B Second wave peak,HU,Hungary,2022,100,0.00164,hu
+B Second wave peak,HU,Hungary,2023,0,0.024402,hu
+B Second wave peak,HU,Hungary,2023,20,-0.059905,hu
+B Second wave peak,HU,Hungary,2023,40,-0.028451,hu
+B Second wave peak,HU,Hungary,2023,60,-0.143149,hu
+B Second wave peak,HU,Hungary,2023,80,0.080307,hu
+B Second wave peak,HU,Hungary,2023,100,0.007046,hu
+B Second wave peak,HU,Hungary,2024,0,-0.032852,hu
+B Second wave peak,HU,Hungary,2024,20,-0.068173,hu
+B Second wave peak,HU,Hungary,2024,40,-0.053675,hu
+B Second wave peak,HU,Hungary,2024,60,0.006209,hu
+B Second wave peak,HU,Hungary,2024,80,0.106632,hu
+B Second wave peak,HU,Hungary,2024,100,0.007313,hu
+B Second wave peak,LT,Lithuania,2020,0,0.024925,lt
+B Second wave peak,LT,Lithuania,2020,20,0.042887,lt
+B Second wave peak,LT,Lithuania,2020,40,-0.644946,lt
+B Second wave peak,LT,Lithuania,2020,60,-0.68322,lt
+B Second wave peak,LT,Lithuania,2020,80,-0.233511,lt
+B Second wave peak,LT,Lithuania,2020,100,-3.09e-4,lt
+B Second wave peak,LT,Lithuania,2020-2024,0,0.013051,lt
+B Second wave peak,LT,Lithuania,2020-2024,20,0.02898,lt
+B Second wave peak,LT,Lithuania,2020-2024,40,-0.615572,lt
+B Second wave peak,LT,Lithuania,2020-2024,60,-0.519024,lt
+B Second wave peak,LT,Lithuania,2020-2024,80,-0.206542,lt
+B Second wave peak,LT,Lithuania,2020-2024,100,-0.004298,lt
+B Second wave peak,LT,Lithuania,2021,0,-0.004209,lt
+B Second wave peak,LT,Lithuania,2021,20,-0.103489,lt
+B Second wave peak,LT,Lithuania,2021,40,-0.945482,lt
+B Second wave peak,LT,Lithuania,2021,60,-1.139092,lt
+B Second wave peak,LT,Lithuania,2021,80,-0.528575,lt
+B Second wave peak,LT,Lithuania,2021,100,-0.001826,lt
+B Second wave peak,LT,Lithuania,2022,0,0.039228,lt
+B Second wave peak,LT,Lithuania,2022,20,-0.001143,lt
+B Second wave peak,LT,Lithuania,2022,40,-0.569819,lt
+B Second wave peak,LT,Lithuania,2022,60,-0.599716,lt
+B Second wave peak,LT,Lithuania,2022,80,-0.333804,lt
+B Second wave peak,LT,Lithuania,2022,100,-0.003824,lt
+B Second wave peak,LT,Lithuania,2023,0,0.005468,lt
+B Second wave peak,LT,Lithuania,2023,20,0.133492,lt
+B Second wave peak,LT,Lithuania,2023,40,-0.420796,lt
+B Second wave peak,LT,Lithuania,2023,60,0.048116,lt
+B Second wave peak,LT,Lithuania,2023,80,0.078586,lt
+B Second wave peak,LT,Lithuania,2023,100,-0.009377,lt
+B Second wave peak,LT,Lithuania,2024,0,-0.003375,lt
+B Second wave peak,LT,Lithuania,2024,20,0.074137,lt
+B Second wave peak,LT,Lithuania,2024,40,-0.464225,lt
+B Second wave peak,LT,Lithuania,2024,60,-0.12395,lt
+B Second wave peak,LT,Lithuania,2024,80,0.109374,lt
+B Second wave peak,LT,Lithuania,2024,100,-0.008719,lt
+B Second wave peak,LV,Latvia,2020,0,-0.03635,lv
+B Second wave peak,LV,Latvia,2020,20,0.173872,lv
+B Second wave peak,LV,Latvia,2020,40,-0.115043,lv
+B Second wave peak,LV,Latvia,2020,60,-0.333145,lv
+B Second wave peak,LV,Latvia,2020,80,-0.109809,lv
+B Second wave peak,LV,Latvia,2020,100,0.00373,lv
+B Second wave peak,LV,Latvia,2020-2024,0,0.006367,lv
+B Second wave peak,LV,Latvia,2020-2024,20,0.021441,lv
+B Second wave peak,LV,Latvia,2020-2024,40,-0.535126,lv
+B Second wave peak,LV,Latvia,2020-2024,60,-0.643335,lv
+B Second wave peak,LV,Latvia,2020-2024,80,-0.237546,lv
+B Second wave peak,LV,Latvia,2020-2024,100,0.001505,lv
+B Second wave peak,LV,Latvia,2021,0,0.038672,lv
+B Second wave peak,LV,Latvia,2021,20,-0.056482,lv
+B Second wave peak,LV,Latvia,2021,40,-0.98740000000000006,lv
+B Second wave peak,LV,Latvia,2021,60,-1.393345,lv
+B Second wave peak,LV,Latvia,2021,80,-0.526954,lv
+B Second wave peak,LV,Latvia,2021,100,-2.47e-4,lv
+B Second wave peak,LV,Latvia,2022,0,-0.0062,lv
+B Second wave peak,LV,Latvia,2022,20,-0.06951,lv
+B Second wave peak,LV,Latvia,2022,40,-0.690004,lv
+B Second wave peak,LV,Latvia,2022,60,-0.758842,lv
+B Second wave peak,LV,Latvia,2022,80,-0.332751,lv
+B Second wave peak,LV,Latvia,2022,100,0.001139,lv
+B Second wave peak,LV,Latvia,2023,0,-0.014613,lv
+B Second wave peak,LV,Latvia,2023,20,-0.009413,lv
+B Second wave peak,LV,Latvia,2023,40,-0.471112,lv
+B Second wave peak,LV,Latvia,2023,60,-0.458614,lv
+B Second wave peak,LV,Latvia,2023,80,-0.101995,lv
+B Second wave peak,LV,Latvia,2023,100,0.001752,lv
+B Second wave peak,LV,Latvia,2024,0,0.070366,lv
+B Second wave peak,LV,Latvia,2024,20,0.075626,lv
+B Second wave peak,LV,Latvia,2024,40,-0.369597,lv
+B Second wave peak,LV,Latvia,2024,60,-0.181955,lv
+B Second wave peak,LV,Latvia,2024,80,-0.040279,lv
+B Second wave peak,LV,Latvia,2024,100,0.004872,lv
+B Second wave peak,PL,Poland,2020,0,0.026068,pl
+B Second wave peak,PL,Poland,2020,20,-0.100094,pl
+B Second wave peak,PL,Poland,2020,40,-0.231404,pl
+B Second wave peak,PL,Poland,2020,60,-0.838339,pl
+B Second wave peak,PL,Poland,2020,80,-0.353476,pl
+B Second wave peak,PL,Poland,2020,100,-0.003347,pl
+B Second wave peak,PL,Poland,2020-2024,0,-0.029539,pl
+B Second wave peak,PL,Poland,2020-2024,20,-0.107514,pl
+B Second wave peak,PL,Poland,2020-2024,40,-0.158865,pl
+B Second wave peak,PL,Poland,2020-2024,60,-0.473916,pl
+B Second wave peak,PL,Poland,2020-2024,80,-0.300506,pl
+B Second wave peak,PL,Poland,2020-2024,100,-0.001811,pl
+B Second wave peak,PL,Poland,2021,0,-0.03955,pl
+B Second wave peak,PL,Poland,2021,20,-0.15967,pl
+B Second wave peak,PL,Poland,2021,40,-0.492919,pl
+B Second wave peak,PL,Poland,2021,60,-1.301477,pl
+B Second wave peak,PL,Poland,2021,80,-0.60949,pl
+B Second wave peak,PL,Poland,2021,100,-0.001534,pl
+B Second wave peak,PL,Poland,2022,0,-0.055271,pl
+B Second wave peak,PL,Poland,2022,20,-0.139082,pl
+B Second wave peak,PL,Poland,2022,40,-0.159378,pl
+B Second wave peak,PL,Poland,2022,60,-0.400448,pl
+B Second wave peak,PL,Poland,2022,80,-0.340292,pl
+B Second wave peak,PL,Poland,2022,100,-0.002291,pl
+B Second wave peak,PL,Poland,2023,0,-0.046097,pl
+B Second wave peak,PL,Poland,2023,20,-0.07725,pl
+B Second wave peak,PL,Poland,2023,40,0.047432,pl
+B Second wave peak,PL,Poland,2023,60,0.042336,pl
+B Second wave peak,PL,Poland,2023,80,-0.067392,pl
+B Second wave peak,PL,Poland,2023,100,-0.001085,pl
+B Second wave peak,PL,Poland,2024,0,-0.037095,pl
+B Second wave peak,PL,Poland,2024,20,-0.052691,pl
+B Second wave peak,PL,Poland,2024,40,0.064683,pl
+B Second wave peak,PL,Poland,2024,60,0.178007,pl
+B Second wave peak,PL,Poland,2024,80,-0.031281,pl
+B Second wave peak,PL,Poland,2024,100,0.001254,pl
+B Second wave peak,SK,Slovakia,2020,0,-0.01717,sk
+B Second wave peak,SK,Slovakia,2020,20,-0.013672,sk
+B Second wave peak,SK,Slovakia,2020,40,-0.121713,sk
+B Second wave peak,SK,Slovakia,2020,60,-0.5287,sk
+B Second wave peak,SK,Slovakia,2020,80,-0.245831,sk
+B Second wave peak,SK,Slovakia,2020,100,4.42e-4,sk
+B Second wave peak,SK,Slovakia,2020-2024,0,-0.009843,sk
+B Second wave peak,SK,Slovakia,2020-2024,20,-0.078509,sk
+B Second wave peak,SK,Slovakia,2020-2024,40,-0.257414,sk
+B Second wave peak,SK,Slovakia,2020-2024,60,-0.67445,sk
+B Second wave peak,SK,Slovakia,2020-2024,80,-0.278584,sk
+B Second wave peak,SK,Slovakia,2020-2024,100,-6.3e-5,sk
+B Second wave peak,SK,Slovakia,2021,0,0.022019,sk
+B Second wave peak,SK,Slovakia,2021,20,-0.143972,sk
+B Second wave peak,SK,Slovakia,2021,40,-0.720984,sk
+B Second wave peak,SK,Slovakia,2021,60,-1.826037,sk
+B Second wave peak,SK,Slovakia,2021,80,-0.679029,sk
+B Second wave peak,SK,Slovakia,2021,100,-3.59e-4,sk
+B Second wave peak,SK,Slovakia,2022,0,-0.014806,sk
+B Second wave peak,SK,Slovakia,2022,20,-0.084799,sk
+B Second wave peak,SK,Slovakia,2022,40,-0.240542,sk
+B Second wave peak,SK,Slovakia,2022,60,-0.564589,sk
+B Second wave peak,SK,Slovakia,2022,80,-0.335087,sk
+B Second wave peak,SK,Slovakia,2022,100,-7.07e-4,sk
+B Second wave peak,SK,Slovakia,2023,0,-0.019408,sk
+B Second wave peak,SK,Slovakia,2023,20,-0.057897,sk
+B Second wave peak,SK,Slovakia,2023,40,-0.094295,sk
+B Second wave peak,SK,Slovakia,2023,60,-0.182745,sk
+B Second wave peak,SK,Slovakia,2023,80,-0.025373,sk
+B Second wave peak,SK,Slovakia,2023,100,0.001958,sk
+B Second wave peak,SK,Slovakia,2024,0,-0.02891,sk
+B Second wave peak,SK,Slovakia,2024,20,-0.089574,sk
+B Second wave peak,SK,Slovakia,2024,40,-0.059466,sk
+B Second wave peak,SK,Slovakia,2024,60,-0.093318,sk
+B Second wave peak,SK,Slovakia,2024,80,0.019494,sk
+B Second wave peak,SK,Slovakia,2024,100,0.001285,sk
+B Second wave peak,US,USA,2020,0,0.015653,us
+B Second wave peak,US,USA,2020,20,-0.196839,us
+B Second wave peak,US,USA,2020,40,-0.454558,us
+B Second wave peak,US,USA,2020,60,-0.725545,us
+B Second wave peak,US,USA,2020,80,-0.428762,us
+B Second wave peak,US,USA,2020,100,-0.004097,us
+B Second wave peak,US,USA,2020-2024,0,-0.020989,us
+B Second wave peak,US,USA,2020-2024,20,-0.076731,us
+B Second wave peak,US,USA,2020-2024,40,-0.362532,us
+B Second wave peak,US,USA,2020-2024,60,-0.443158,us
+B Second wave peak,US,USA,2020-2024,80,-0.225599,us
+B Second wave peak,US,USA,2020-2024,100,-0.002321,us
+B Second wave peak,US,USA,2021,0,-0.033,us
+B Second wave peak,US,USA,2021,20,-0.338044,us
+B Second wave peak,US,USA,2021,40,-0.795586,us
+B Second wave peak,US,USA,2021,60,-0.911836,us
+B Second wave peak,US,USA,2021,80,-0.329602,us
+B Second wave peak,US,USA,2021,100,-0.002309,us
+B Second wave peak,US,USA,2022,0,-0.045636,us
+B Second wave peak,US,USA,2022,20,-0.132652,us
+B Second wave peak,US,USA,2022,40,-0.388385,us
+B Second wave peak,US,USA,2022,60,-0.484175,us
+B Second wave peak,US,USA,2022,80,-0.264962,us
+B Second wave peak,US,USA,2022,100,-0.002851,us
+B Second wave peak,US,USA,2023,0,-0.033981,us
+B Second wave peak,US,USA,2023,20,0.043064,us
+B Second wave peak,US,USA,2023,40,-0.151489,us
+B Second wave peak,US,USA,2023,60,-0.110013,us
+B Second wave peak,US,USA,2023,80,-0.075756,us
+B Second wave peak,US,USA,2023,100,-2.62e-4,us
+B Second wave peak,US,USA,2024,0,-0.009587,us
+B Second wave peak,US,USA,2024,20,0.262405,us
+B Second wave peak,US,USA,2024,40,0.017259,us
+B Second wave peak,US,USA,2024,60,0.016152,us
+B Second wave peak,US,USA,2024,80,-0.007502,us
+B Second wave peak,US,USA,2024,100,0.001065,us
+C Late peak,DK,Denmark,2020,0,0.029097,dk
+C Late peak,DK,Denmark,2020,20,-0.043402,dk
+C Late peak,DK,Denmark,2020,40,0.029853,dk
+C Late peak,DK,Denmark,2020,60,-0.083179,dk
+C Late peak,DK,Denmark,2020,80,0.004591,dk
+C Late peak,DK,Denmark,2020,100,-3.3e-4,dk
+C Late peak,DK,Denmark,2020-2024,0,0.008306,dk
+C Late peak,DK,Denmark,2020-2024,20,-0.031603,dk
+C Late peak,DK,Denmark,2020-2024,40,-0.047899,dk
+C Late peak,DK,Denmark,2020-2024,60,-0.261308,dk
+C Late peak,DK,Denmark,2020-2024,80,-0.113975,dk
+C Late peak,DK,Denmark,2020-2024,100,-0.001385,dk
+C Late peak,DK,Denmark,2021,0,0.019422,dk
+C Late peak,DK,Denmark,2021,20,-0.006058,dk
+C Late peak,DK,Denmark,2021,40,-0.036357,dk
+C Late peak,DK,Denmark,2021,60,-0.253654,dk
+C Late peak,DK,Denmark,2021,80,-0.122937,dk
+C Late peak,DK,Denmark,2021,100,-0.002151,dk
+C Late peak,DK,Denmark,2022,0,0.035495,dk
+C Late peak,DK,Denmark,2022,20,-0.03543,dk
+C Late peak,DK,Denmark,2022,40,-0.083949,dk
+C Late peak,DK,Denmark,2022,60,-0.408153,dk
+C Late peak,DK,Denmark,2022,80,-0.250531,dk
+C Late peak,DK,Denmark,2022,100,-0.002736,dk
+C Late peak,DK,Denmark,2023,0,0.0308,dk
+C Late peak,DK,Denmark,2023,20,-0.043645,dk
+C Late peak,DK,Denmark,2023,40,-0.081234,dk
+C Late peak,DK,Denmark,2023,60,-0.349445,dk
+C Late peak,DK,Denmark,2023,80,-0.147385,dk
+C Late peak,DK,Denmark,2023,100,-0.00134,dk
+C Late peak,DK,Denmark,2024,0,-0.078996,dk
+C Late peak,DK,Denmark,2024,20,-0.027921,dk
+C Late peak,DK,Denmark,2024,40,-0.071977,dk
+C Late peak,DK,Denmark,2024,60,-0.205277,dk
+C Late peak,DK,Denmark,2024,80,-0.041361,dk
+C Late peak,DK,Denmark,2024,100,9.18e-4,dk
+C Late peak,FI,Finland,2020,0,-0.021624,fi
+C Late peak,FI,Finland,2020,20,-0.07512,fi
+C Late peak,FI,Finland,2020,40,-0.162304,fi
+C Late peak,FI,Finland,2020,60,-0.064799,fi
+C Late peak,FI,Finland,2020,80,-0.038598,fi
+C Late peak,FI,Finland,2020,100,0.002094,fi
+C Late peak,FI,Finland,2020-2024,0,-0.037463,fi
+C Late peak,FI,Finland,2020-2024,20,-0.065511,fi
+C Late peak,FI,Finland,2020-2024,40,-0.217288,fi
+C Late peak,FI,Finland,2020-2024,60,-0.287385,fi
+C Late peak,FI,Finland,2020-2024,80,-0.250182,fi
+C Late peak,FI,Finland,2020-2024,100,-0.003015,fi
+C Late peak,FI,Finland,2021,0,-0.023724,fi
+C Late peak,FI,Finland,2021,20,-0.016347,fi
+C Late peak,FI,Finland,2021,40,-0.171243,fi
+C Late peak,FI,Finland,2021,60,-0.215657,fi
+C Late peak,FI,Finland,2021,80,-0.144067,fi
+C Late peak,FI,Finland,2021,100,-0.001331,fi
+C Late peak,FI,Finland,2022,0,-0.04101,fi
+C Late peak,FI,Finland,2022,20,-0.067895,fi
+C Late peak,FI,Finland,2022,40,-0.263352,fi
+C Late peak,FI,Finland,2022,60,-0.494422,fi
+C Late peak,FI,Finland,2022,80,-0.501938,fi
+C Late peak,FI,Finland,2022,100,-0.004752,fi
+C Late peak,FI,Finland,2023,0,-0.06293,fi
+C Late peak,FI,Finland,2023,20,-0.107078,fi
+C Late peak,FI,Finland,2023,40,-0.26127,fi
+C Late peak,FI,Finland,2023,60,-0.400107,fi
+C Late peak,FI,Finland,2023,80,-0.377837,fi
+C Late peak,FI,Finland,2023,100,-0.003626,fi
+C Late peak,FI,Finland,2024,0,-0.0403,fi
+C Late peak,FI,Finland,2024,20,-0.061396,fi
+C Late peak,FI,Finland,2024,40,-0.229202,fi
+C Late peak,FI,Finland,2024,60,-0.235173,fi
+C Late peak,FI,Finland,2024,80,-0.155547,fi
+C Late peak,FI,Finland,2024,100,-0.00418,fi
+C Late peak,IS,Iceland,2020,0,-0.243607,is
+C Late peak,IS,Iceland,2020,20,0.031121,is
+C Late peak,IS,Iceland,2020,40,0.06692,is
+C Late peak,IS,Iceland,2020,60,0.041019,is
+C Late peak,IS,Iceland,2020,80,0.075293,is
+C Late peak,IS,Iceland,2020,100,0.016235,is
+C Late peak,IS,Iceland,2020-2024,0,-0.237753,is
+C Late peak,IS,Iceland,2020-2024,20,0.001653,is
+C Late peak,IS,Iceland,2020-2024,40,0.130434,is
+C Late peak,IS,Iceland,2020-2024,60,-0.156758,is
+C Late peak,IS,Iceland,2020-2024,80,-0.150021,is
+C Late peak,IS,Iceland,2020-2024,100,0.00947,is
+C Late peak,IS,Iceland,2021,0,-0.362665,is
+C Late peak,IS,Iceland,2021,20,-0.023454,is
+C Late peak,IS,Iceland,2021,40,0.206713,is
+C Late peak,IS,Iceland,2021,60,0.039673,is
+C Late peak,IS,Iceland,2021,80,0.144678,is
+C Late peak,IS,Iceland,2021,100,0.020741,is
+C Late peak,IS,Iceland,2022,0,-0.11751,is
+C Late peak,IS,Iceland,2022,20,0.041275,is
+C Late peak,IS,Iceland,2022,40,0.128362,is
+C Late peak,IS,Iceland,2022,60,-0.473807,is
+C Late peak,IS,Iceland,2022,80,-0.436757,is
+C Late peak,IS,Iceland,2022,100,0.005245,is
+C Late peak,IS,Iceland,2023,0,-0.261529,is
+C Late peak,IS,Iceland,2023,20,-0.063274,is
+C Late peak,IS,Iceland,2023,40,-0.017683,is
+C Late peak,IS,Iceland,2023,60,-0.042946,is
+C Late peak,IS,Iceland,2023,80,-0.236758,is
+C Late peak,IS,Iceland,2023,100,0.020225,is
+C Late peak,IS,Iceland,2024,0,-0.202702,is
+C Late peak,IS,Iceland,2024,20,0.023388,is
+C Late peak,IS,Iceland,2024,40,0.270224,is
+C Late peak,IS,Iceland,2024,60,-0.299322,is
+C Late peak,IS,Iceland,2024,80,-0.252363,is
+C Late peak,IS,Iceland,2024,100,0.008554,is
+C Late peak,JP,Japan,2020,0,-0.006321,jp
+C Late peak,JP,Japan,2020,20,-0.040404,jp
+C Late peak,JP,Japan,2020,40,-0.036193,jp
+C Late peak,JP,Japan,2020,60,-0.012864,jp
+C Late peak,JP,Japan,2020,80,0.159074,jp
+C Late peak,JP,Japan,2020,100,0.012119,jp
+C Late peak,JP,Japan,2020-2024,0,-0.035823,jp
+C Late peak,JP,Japan,2020-2024,20,-0.077348,jp
+C Late peak,JP,Japan,2020-2024,40,-0.108572,jp
+C Late peak,JP,Japan,2020-2024,60,-0.255028,jp
+C Late peak,JP,Japan,2020-2024,80,-0.185545,jp
+C Late peak,JP,Japan,2020-2024,100,6.71e-4,jp
+C Late peak,JP,Japan,2021,0,-0.016052,jp
+C Late peak,JP,Japan,2021,20,-0.057609,jp
+C Late peak,JP,Japan,2021,40,-0.063777,jp
+C Late peak,JP,Japan,2021,60,-0.106804,jp
+C Late peak,JP,Japan,2021,80,0.01425,jp
+C Late peak,JP,Japan,2021,100,0.004717,jp
+C Late peak,JP,Japan,2022,0,-0.029096,jp
+C Late peak,JP,Japan,2022,20,-0.076101,jp
+C Late peak,JP,Japan,2022,40,-0.123742,jp
+C Late peak,JP,Japan,2022,60,-0.328173,jp
+C Late peak,JP,Japan,2022,80,-0.326071,jp
+C Late peak,JP,Japan,2022,100,-0.004941,jp
+C Late peak,JP,Japan,2023,0,-0.058534,jp
+C Late peak,JP,Japan,2023,20,-0.103136,jp
+C Late peak,JP,Japan,2023,40,-0.153836,jp
+C Late peak,JP,Japan,2023,60,-0.367452,jp
+C Late peak,JP,Japan,2023,80,-0.330332,jp
+C Late peak,JP,Japan,2023,100,-3.7e-5,jp
+C Late peak,JP,Japan,2024,0,-0.073809,jp
+C Late peak,JP,Japan,2024,20,-0.111843,jp
+C Late peak,JP,Japan,2024,40,-0.162095,jp
+C Late peak,JP,Japan,2024,60,-0.444152,jp
+C Late peak,JP,Japan,2024,80,-0.389713,jp
+C Late peak,JP,Japan,2024,100,-0.002392,jp
+C Late peak,NO,Norway,2020,0,-0.005039,no
+C Late peak,NO,Norway,2020,20,-0.029678,no
+C Late peak,NO,Norway,2020,40,-0.028279,no
+C Late peak,NO,Norway,2020,60,0.023451,no
+C Late peak,NO,Norway,2020,80,0.03294,no
+C Late peak,NO,Norway,2020,100,0.005001,no
+C Late peak,NO,Norway,2020-2024,0,-0.044012,no
+C Late peak,NO,Norway,2020-2024,20,-0.052857,no
+C Late peak,NO,Norway,2020-2024,40,-0.107768,no
+C Late peak,NO,Norway,2020-2024,60,-0.193309,no
+C Late peak,NO,Norway,2020-2024,80,-0.173687,no
+C Late peak,NO,Norway,2020-2024,100,6.88e-4,no
+C Late peak,NO,Norway,2021,0,-0.019532,no
+C Late peak,NO,Norway,2021,20,0.002397,no
+C Late peak,NO,Norway,2021,40,-0.04193,no
+C Late peak,NO,Norway,2021,60,-0.091647,no
+C Late peak,NO,Norway,2021,80,-0.092862,no
+C Late peak,NO,Norway,2021,100,0.001823,no
+C Late peak,NO,Norway,2022,0,-0.027959,no
+C Late peak,NO,Norway,2022,20,-0.038494,no
+C Late peak,NO,Norway,2022,40,-0.167571,no
+C Late peak,NO,Norway,2022,60,-0.356753,no
+C Late peak,NO,Norway,2022,80,-0.383526,no
+C Late peak,NO,Norway,2022,100,-0.002402,no
+C Late peak,NO,Norway,2023,0,-0.090191,no
+C Late peak,NO,Norway,2023,20,-0.113448,no
+C Late peak,NO,Norway,2023,40,-0.146552,no
+C Late peak,NO,Norway,2023,60,-0.231207,no
+C Late peak,NO,Norway,2023,80,-0.198418,no
+C Late peak,NO,Norway,2023,100,-4.96e-4,no
+C Late peak,NO,Norway,2024,0,-0.07876,no
+C Late peak,NO,Norway,2024,20,-0.083269,no
+C Late peak,NO,Norway,2024,40,-0.150543,no
+C Late peak,NO,Norway,2024,60,-0.282236,no
+C Late peak,NO,Norway,2024,80,-0.201927,no
+C Late peak,NO,Norway,2024,100,0.002566,no
+C Late peak,TW,Taiwan,2020,0,0.028149,tw
+C Late peak,TW,Taiwan,2020,20,-0.006658,tw
+C Late peak,TW,Taiwan,2020,40,0.063497,tw
+C Late peak,TW,Taiwan,2020,60,0.119516,tw
+C Late peak,TW,Taiwan,2020,80,0.173591,tw
+C Late peak,TW,Taiwan,2020,100,-0.009265,tw
+C Late peak,TW,Taiwan,2020-2024,0,-0.069856,tw
+C Late peak,TW,Taiwan,2020-2024,20,-0.063569,tw
+C Late peak,TW,Taiwan,2020-2024,40,-0.059542,tw
+C Late peak,TW,Taiwan,2020-2024,60,-0.259066,tw
+C Late peak,TW,Taiwan,2020-2024,80,-0.167348,tw
+C Late peak,TW,Taiwan,2020-2024,100,-0.017172,tw
+C Late peak,TW,Taiwan,2021,0,-0.049781,tw
+C Late peak,TW,Taiwan,2021,20,-0.043364,tw
+C Late peak,TW,Taiwan,2021,40,-0.01033,tw
+C Late peak,TW,Taiwan,2021,60,-0.101993,tw
+C Late peak,TW,Taiwan,2021,80,-0.004883,tw
+C Late peak,TW,Taiwan,2021,100,-0.004523,tw
+C Late peak,TW,Taiwan,2022,0,-0.076943,tw
+C Late peak,TW,Taiwan,2022,20,-0.081819,tw
+C Late peak,TW,Taiwan,2022,40,-0.12207,tw
+C Late peak,TW,Taiwan,2022,60,-0.46834,tw
+C Late peak,TW,Taiwan,2022,80,-0.487449,tw
+C Late peak,TW,Taiwan,2022,100,-0.013957,tw
+C Late peak,TW,Taiwan,2023,0,-0.111892,tw
+C Late peak,TW,Taiwan,2023,20,-0.09342,tw
+C Late peak,TW,Taiwan,2023,40,-0.127474,tw
+C Late peak,TW,Taiwan,2023,60,-0.449723,tw
+C Late peak,TW,Taiwan,2023,80,-0.317514,tw
+C Late peak,TW,Taiwan,2023,100,-0.020523,tw
+C Late peak,TW,Taiwan,2024,0,-0.162711,tw
+C Late peak,TW,Taiwan,2024,20,-0.098884,tw
+C Late peak,TW,Taiwan,2024,40,-0.101663,tw
+C Late peak,TW,Taiwan,2024,60,-0.329385,tw
+C Late peak,TW,Taiwan,2024,80,-0.120623,tw
+C Late peak,TW,Taiwan,2024,100,-0.028555,tw
+D Prolonged depression,AT,Austria,2020,0,-0.040859,at
+D Prolonged depression,AT,Austria,2020,20,-0.005375,at
+D Prolonged depression,AT,Austria,2020,40,-0.044751,at
+D Prolonged depression,AT,Austria,2020,60,-0.300497,at
+D Prolonged depression,AT,Austria,2020,80,-0.296245,at
+D Prolonged depression,AT,Austria,2020,100,0.002483,at
+D Prolonged depression,AT,Austria,2020-2024,0,-0.042973,at
+D Prolonged depression,AT,Austria,2020-2024,20,-0.068505,at
+D Prolonged depression,AT,Austria,2020-2024,40,-0.09085,at
+D Prolonged depression,AT,Austria,2020-2024,60,-0.240145,at
+D Prolonged depression,AT,Austria,2020-2024,80,-0.280291,at
+D Prolonged depression,AT,Austria,2020-2024,100,0.005498,at
+D Prolonged depression,AT,Austria,2021,0,-0.017209,at
+D Prolonged depression,AT,Austria,2021,20,-0.067982,at
+D Prolonged depression,AT,Austria,2021,40,-0.132953,at
+D Prolonged depression,AT,Austria,2021,60,-0.417929,at
+D Prolonged depression,AT,Austria,2021,80,-0.272569,at
+D Prolonged depression,AT,Austria,2021,100,0.007739,at
+D Prolonged depression,AT,Austria,2022,0,-0.022313,at
+D Prolonged depression,AT,Austria,2022,20,-0.07644,at
+D Prolonged depression,AT,Austria,2022,40,-0.099777,at
+D Prolonged depression,AT,Austria,2022,60,-0.309157,at
+D Prolonged depression,AT,Austria,2022,80,-0.395129,at
+D Prolonged depression,AT,Austria,2022,100,0.005461,at
+D Prolonged depression,AT,Austria,2023,0,-0.056464,at
+D Prolonged depression,AT,Austria,2023,20,-0.080586,at
+D Prolonged depression,AT,Austria,2023,40,-0.088002,at
+D Prolonged depression,AT,Austria,2023,60,-0.144496,at
+D Prolonged depression,AT,Austria,2023,80,-0.242036,at
+D Prolonged depression,AT,Austria,2023,100,0.007619,at
+D Prolonged depression,AT,Austria,2024,0,-0.081093,at
+D Prolonged depression,AT,Austria,2024,20,-0.116975,at
+D Prolonged depression,AT,Austria,2024,40,-0.091549,at
+D Prolonged depression,AT,Austria,2024,60,-0.033603,at
+D Prolonged depression,AT,Austria,2024,80,-0.184881,at
+D Prolonged depression,AT,Austria,2024,100,0.004499,at
+D Prolonged depression,DE,Germany,2020,0,0.019044,de
+D Prolonged depression,DE,Germany,2020,20,-0.016138,de
+D Prolonged depression,DE,Germany,2020,40,-0.036804,de
+D Prolonged depression,DE,Germany,2020,60,-0.151404,de
+D Prolonged depression,DE,Germany,2020,80,-0.100202,de
+D Prolonged depression,DE,Germany,2020,100,-0.003302,de
+D Prolonged depression,DE,Germany,2020-2024,0,-0.016378,de
+D Prolonged depression,DE,Germany,2020-2024,20,-0.03849,de
+D Prolonged depression,DE,Germany,2020-2024,40,-0.081261,de
+D Prolonged depression,DE,Germany,2020-2024,60,-0.241397,de
+D Prolonged depression,DE,Germany,2020-2024,80,-0.083502,de
+D Prolonged depression,DE,Germany,2020-2024,100,-0.00326,de
+D Prolonged depression,DE,Germany,2021,0,0.014164,de
+D Prolonged depression,DE,Germany,2021,20,-0.034365,de
+D Prolonged depression,DE,Germany,2021,40,-0.140642,de
+D Prolonged depression,DE,Germany,2021,60,-0.375365,de
+D Prolonged depression,DE,Germany,2021,80,-0.094236,de
+D Prolonged depression,DE,Germany,2021,100,-0.002939,de
+D Prolonged depression,DE,Germany,2022,0,-0.009184,de
+D Prolonged depression,DE,Germany,2022,20,-0.059227,de
+D Prolonged depression,DE,Germany,2022,40,-0.114226,de
+D Prolonged depression,DE,Germany,2022,60,-0.413259,de
+D Prolonged depression,DE,Germany,2022,80,-0.225383,de
+D Prolonged depression,DE,Germany,2022,100,-0.003555,de
+D Prolonged depression,DE,Germany,2023,0,-0.017278,de
+D Prolonged depression,DE,Germany,2023,20,-0.043948,de
+D Prolonged depression,DE,Germany,2023,40,-0.067132,de
+D Prolonged depression,DE,Germany,2023,60,-0.214933,de
+D Prolonged depression,DE,Germany,2023,80,-0.044165,de
+D Prolonged depression,DE,Germany,2023,100,-0.002948,de
+D Prolonged depression,DE,Germany,2024,0,-0.094876,de
+D Prolonged depression,DE,Germany,2024,20,-0.04012,de
+D Prolonged depression,DE,Germany,2024,40,-0.048695,de
+D Prolonged depression,DE,Germany,2024,60,-0.061988,de
+D Prolonged depression,DE,Germany,2024,80,0.05375,de
+D Prolonged depression,DE,Germany,2024,100,-0.00315,de
+D Prolonged depression,FR,France,2020,0,0.024795,fr
+D Prolonged depression,FR,France,2020,20,-0.013108,fr
+D Prolonged depression,FR,France,2020,40,-0.056868,fr
+D Prolonged depression,FR,France,2020,60,-0.290911,fr
+D Prolonged depression,FR,France,2020,80,-0.333223,fr
+D Prolonged depression,FR,France,2020,100,-0.006026,fr
+D Prolonged depression,FR,France,2020-2024,0,-0.017664,fr
+D Prolonged depression,FR,France,2020-2024,20,-0.05558,fr
+D Prolonged depression,FR,France,2020-2024,40,-0.054825,fr
+D Prolonged depression,FR,France,2020-2024,60,-0.311995,fr
+D Prolonged depression,FR,France,2020-2024,80,-0.151343,fr
+D Prolonged depression,FR,France,2020-2024,100,-0.019021,fr
+D Prolonged depression,FR,France,2021,0,-5.52e-4,fr
+D Prolonged depression,FR,France,2021,20,-0.04572,fr
+D Prolonged depression,FR,France,2021,40,-0.054635,fr
+D Prolonged depression,FR,France,2021,60,-0.439677,fr
+D Prolonged depression,FR,France,2021,80,-0.152828,fr
+D Prolonged depression,FR,France,2021,100,-0.016785,fr
+D Prolonged depression,FR,France,2022,0,-0.035391,fr
+D Prolonged depression,FR,France,2022,20,-0.079885,fr
+D Prolonged depression,FR,France,2022,40,-0.077179,fr
+D Prolonged depression,FR,France,2022,60,-0.418055,fr
+D Prolonged depression,FR,France,2022,80,-0.236381,fr
+D Prolonged depression,FR,France,2022,100,-0.019779,fr
+D Prolonged depression,FR,France,2023,0,-0.029527,fr
+D Prolonged depression,FR,France,2023,20,-0.070843,fr
+D Prolonged depression,FR,France,2023,40,-0.035754,fr
+D Prolonged depression,FR,France,2023,60,-0.236688,fr
+D Prolonged depression,FR,France,2023,80,-0.015154,fr
+D Prolonged depression,FR,France,2023,100,-0.024216,fr
+D Prolonged depression,FR,France,2024,0,-0.049744,fr
+D Prolonged depression,FR,France,2024,20,-0.069455,fr
+D Prolonged depression,FR,France,2024,40,-0.048568,fr
+D Prolonged depression,FR,France,2024,60,-0.180514,fr
+D Prolonged depression,FR,France,2024,80,0.007247,fr
+D Prolonged depression,FR,France,2024,100,-0.02635,fr
+D Prolonged depression,GB-NIR,Northern Ireland,2020,0,-0.045483,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020,20,-0.06027,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020,40,-0.127815,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020,60,-0.455992,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020,80,-0.305115,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020,100,9.6e-4,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,0,-0.057027,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,20,2.24e-4,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,40,-0.203877,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,60,-0.432155,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,80,-0.170583,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2020-2024,100,0.001615,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,0,-0.088188,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,20,-0.134105,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,40,-0.254111,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,60,-0.468625,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,80,-0.198973,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2021,100,0.002296,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,0,-0.104609,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,20,0.13193,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,40,-0.128745,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,60,-0.370924,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,80,-0.140087,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2022,100,7.9e-5,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,0,0.007962,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,20,0.141097,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,40,-0.148629,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,60,-0.326309,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,80,-0.128582,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2023,100,0.001921,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,0,-0.056897,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,20,-0.070331,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,40,-0.359965,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,60,-0.536702,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,80,-0.076008,gb
+D Prolonged depression,GB-NIR,Northern Ireland,2024,100,0.004206,gb
+D Prolonged depression,IL,Israel,2020,0,0.098999,il
+D Prolonged depression,IL,Israel,2020,20,-0.00856,il
+D Prolonged depression,IL,Israel,2020,40,-0.025529,il
+D Prolonged depression,IL,Israel,2020,60,-0.201315,il
+D Prolonged depression,IL,Israel,2020,80,-0.294687,il
+D Prolonged depression,IL,Israel,2020,100,-0.0014,il
+D Prolonged depression,IL,Israel,2020-2024,0,0.051407,il
+D Prolonged depression,IL,Israel,2020-2024,20,-0.12685,il
+D Prolonged depression,IL,Israel,2020-2024,40,-0.01026,il
+D Prolonged depression,IL,Israel,2020-2024,60,-0.162854,il
+D Prolonged depression,IL,Israel,2020-2024,80,-0.455486,il
+D Prolonged depression,IL,Israel,2020-2024,100,-7.07e-4,il
+D Prolonged depression,IL,Israel,2021,0,0.022247,il
+D Prolonged depression,IL,Israel,2021,20,-0.053116,il
+D Prolonged depression,IL,Israel,2021,40,-0.066857,il
+D Prolonged depression,IL,Israel,2021,60,-0.297131,il
+D Prolonged depression,IL,Israel,2021,80,-0.428145,il
+D Prolonged depression,IL,Israel,2021,100,-0.001229,il
+D Prolonged depression,IL,Israel,2022,0,0.032667,il
+D Prolonged depression,IL,Israel,2022,20,-0.033251,il
+D Prolonged depression,IL,Israel,2022,40,6.04e-4,il
+D Prolonged depression,IL,Israel,2022,60,-0.206439,il
+D Prolonged depression,IL,Israel,2022,80,-0.614163,il
+D Prolonged depression,IL,Israel,2022,100,-0.001661,il
+D Prolonged depression,IL,Israel,2023,0,0.060445,il
+D Prolonged depression,IL,Israel,2023,20,-0.354928,il
+D Prolonged depression,IL,Israel,2023,40,0.013135,il
+D Prolonged depression,IL,Israel,2023,60,0.053226,il
+D Prolonged depression,IL,Israel,2023,80,-0.336952,il
+D Prolonged depression,IL,Israel,2023,100,0.002006,il
+D Prolonged depression,IL,Israel,2024,0,0.045935,il
+D Prolonged depression,IL,Israel,2024,20,-0.175571,il
+D Prolonged depression,IL,Israel,2024,40,0.024871,il
+D Prolonged depression,IL,Israel,2024,60,-0.158505,il
+D Prolonged depression,IL,Israel,2024,80,-0.577159,il
+D Prolonged depression,IL,Israel,2024,100,-3.71e-4,il
+D Prolonged depression,NL,Netherlands,2020,0,-0.025901,nl
+D Prolonged depression,NL,Netherlands,2020,20,-0.018262,nl
+D Prolonged depression,NL,Netherlands,2020,40,-0.060166,nl
+D Prolonged depression,NL,Netherlands,2020,60,-0.337832,nl
+D Prolonged depression,NL,Netherlands,2020,80,-0.310601,nl
+D Prolonged depression,NL,Netherlands,2020,100,-8.93e-4,nl
+D Prolonged depression,NL,Netherlands,2020-2024,0,-0.015781,nl
+D Prolonged depression,NL,Netherlands,2020-2024,20,-0.034312,nl
+D Prolonged depression,NL,Netherlands,2020-2024,40,-0.13248,nl
+D Prolonged depression,NL,Netherlands,2020-2024,60,-0.341025,nl
+D Prolonged depression,NL,Netherlands,2020-2024,80,-0.236328,nl
+D Prolonged depression,NL,Netherlands,2020-2024,100,-0.001328,nl
+D Prolonged depression,NL,Netherlands,2021,0,0.004164,nl
+D Prolonged depression,NL,Netherlands,2021,20,-0.035818,nl
+D Prolonged depression,NL,Netherlands,2021,40,-0.163292,nl
+D Prolonged depression,NL,Netherlands,2021,60,-0.464135,nl
+D Prolonged depression,NL,Netherlands,2021,80,-0.249935,nl
+D Prolonged depression,NL,Netherlands,2021,100,-3.29e-4,nl
+D Prolonged depression,NL,Netherlands,2022,0,-0.014291,nl
+D Prolonged depression,NL,Netherlands,2022,20,-0.028256,nl
+D Prolonged depression,NL,Netherlands,2022,40,-0.166563,nl
+D Prolonged depression,NL,Netherlands,2022,60,-0.327372,nl
+D Prolonged depression,NL,Netherlands,2022,80,-0.22419,nl
+D Prolonged depression,NL,Netherlands,2022,100,-0.00165,nl
+D Prolonged depression,NL,Netherlands,2023,0,-0.030525,nl
+D Prolonged depression,NL,Netherlands,2023,20,-0.039325,nl
+D Prolonged depression,NL,Netherlands,2023,40,-0.120143,nl
+D Prolonged depression,NL,Netherlands,2023,60,-0.302941,nl
+D Prolonged depression,NL,Netherlands,2023,80,-0.196466,nl
+D Prolonged depression,NL,Netherlands,2023,100,-0.002062,nl
+D Prolonged depression,NL,Netherlands,2024,0,-0.013753,nl
+D Prolonged depression,NL,Netherlands,2024,20,-0.049107,nl
+D Prolonged depression,NL,Netherlands,2024,40,-0.153601,nl
+D Prolonged depression,NL,Netherlands,2024,60,-0.280805,nl
+D Prolonged depression,NL,Netherlands,2024,80,-0.197606,nl
+D Prolonged depression,NL,Netherlands,2024,100,-0.001458,nl
+D Prolonged depression,PT,Portugal,2020,0,0.043121,pt
+D Prolonged depression,PT,Portugal,2020,20,-0.097775,pt
+D Prolonged depression,PT,Portugal,2020,40,-0.117161,pt
+D Prolonged depression,PT,Portugal,2020,60,-0.317128,pt
+D Prolonged depression,PT,Portugal,2020,80,-0.34114,pt
+D Prolonged depression,PT,Portugal,2020,100,-0.001747,pt
+D Prolonged depression,PT,Portugal,2020-2024,0,0.013246,pt
+D Prolonged depression,PT,Portugal,2020-2024,20,-0.128463,pt
+D Prolonged depression,PT,Portugal,2020-2024,40,-0.090264,pt
+D Prolonged depression,PT,Portugal,2020-2024,60,-0.249949,pt
+D Prolonged depression,PT,Portugal,2020-2024,80,-0.285116,pt
+D Prolonged depression,PT,Portugal,2020-2024,100,-0.002297,pt
+D Prolonged depression,PT,Portugal,2021,0,0.033422,pt
+D Prolonged depression,PT,Portugal,2021,20,-0.103431,pt
+D Prolonged depression,PT,Portugal,2021,40,-0.137169,pt
+D Prolonged depression,PT,Portugal,2021,60,-0.414815,pt
+D Prolonged depression,PT,Portugal,2021,80,-0.361129,pt
+D Prolonged depression,PT,Portugal,2021,100,-0.001672,pt
+D Prolonged depression,PT,Portugal,2022,0,-0.011082,pt
+D Prolonged depression,PT,Portugal,2022,20,-0.127417,pt
+D Prolonged depression,PT,Portugal,2022,40,-0.109255,pt
+D Prolonged depression,PT,Portugal,2022,60,-0.275412,pt
+D Prolonged depression,PT,Portugal,2022,80,-0.372454,pt
+D Prolonged depression,PT,Portugal,2022,100,-0.005153,pt
+D Prolonged depression,PT,Portugal,2023,0,-0.011514,pt
+D Prolonged depression,PT,Portugal,2023,20,-0.148869,pt
+D Prolonged depression,PT,Portugal,2023,40,-0.060392,pt
+D Prolonged depression,PT,Portugal,2023,60,-0.149259,pt
+D Prolonged depression,PT,Portugal,2023,80,-0.168919,pt
+D Prolonged depression,PT,Portugal,2023,100,-0.002239,pt
+D Prolonged depression,PT,Portugal,2024,0,0.0126,pt
+D Prolonged depression,PT,Portugal,2024,20,-0.165339,pt
+D Prolonged depression,PT,Portugal,2024,40,-0.027045,pt
+D Prolonged depression,PT,Portugal,2024,60,-0.097452,pt
+D Prolonged depression,PT,Portugal,2024,80,-0.167918,pt
+D Prolonged depression,PT,Portugal,2024,100,4.37e-4,pt
